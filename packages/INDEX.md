@@ -1292,3 +1292,13 @@
 | 2026-12-11 | 36C25627Q0151 | H912--Fire Dampers Inspection and Testing Services |  | Unrestricted | 7 |
 | 2026-12-30 | W9127827RA002 | Fiscal Year (FY) 2027 Florida Panhandle Optimized Remediation Contract | FL | SBA | 15 |
 | 2026-12-09 | 28321327Q00000019 | Chicago Parking Space Rental |  | SBA | 1 |
+
+## 2026-11-29
+
+| Due | Notice | Title | Place | Set-aside | Files |
+|---|---|---|---|---|---|
+| 2026-12-07 | SPE4A627T188N | 53--SCREW ASSEMBLY |  | Unrestricted | 1 |
+| 2026-12-07 | SPE4A627T188D | 53--WASHER,PRELOADINDI |  | SBA | 1 |
+| 2026-12-14 | SPE7LX27U1510 | 53--SEAL RING,METAL |  | Unrestricted | 1 |
+| 2026-12-14 | SPE4A627U0387 | 53--WASHER,LOCK |  | Unrestricted | 1 |
+| 2026-12-14 | SPE4A627U0385 | 53--NUT,SELF-LOCKING,PLATE |  | Unrestricted | 1 |
