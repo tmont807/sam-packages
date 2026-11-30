@@ -1,0 +1,37 @@
+{
+  "noticeId": "1f36c71333d445259f395a72609ca71a",
+  "solicitationNumber": "N3220527R0009",
+  "title": "Shipboard Automated Maintenance Management System (SAM M)",
+  "naics": "541330",
+  "type": "Sources Sought",
+  "setAside": "SBA",
+  "due": "2026-12-07T18:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE NAVY > MSC > MSC HQS > MSC NORFOLK",
+  "contacts": [
+    {
+      "name": "Brenton D. McCoy Sr.",
+      "email": "brenton.d.mccoy.civ@us.navy.mil",
+      "phone": "7574435885"
+    },
+    {
+      "name": "George Wiggins",
+      "email": "george.w.wiggins2.civ@us.navy.mil",
+      "phone": "5642264752"
+    }
+  ],
+  "files": [
+    {
+      "name": "RFI - SAMM Re-Compete 2024 - 30 Nov 2026.docx",
+      "result": "22 KB"
+    },
+    {
+      "name": "PWS - SAMM - Draft - N7 - 21 Sep 2026.docx",
+      "result": "149 KB"
+    }
+  ],
+  "kind": "sources_sought",
+  "description": " The Engineering Directorate of Military Sealift Command (MSC) requires non-personal engineering services to administer its Engineering Maintenance Management Systems in order to continue support to the fleet in a cost effective manner. The Contractor shall provide non-personal engineering, technical, and system implementation and improvement services in the performance of investigative and design efforts relating to material readiness, preventive and predictive maintenance, and condition monitoring programs. The Government requires engineering and technical services to perform the following: Maintenance engineering services; condition based monitoring technology support services; and shipboard testing and inspection services. Shipboard Automated Maintenance Management System (SAMM) is required for shipboard personnel to document maintenance performed on MSC vessels and record daily machinery operational data. The system also provides a consistent maintenance plan for the MSC fleet. The Logistics and Engineering System (LES) shore-side maintenance systems are required to support the shipboard systems and streamline shore-side engineering functions. The Port Engineer (PENG) system, a component of SAMM, provides Port Engineers a tool to manage contracting, accounting, and document processing during a vessel&#39;s shore-side repair period. SAMM, via the Ship Inspection Program Module, is required to support the MSC Shipboard Material and Readiness Test program and Onboard Contract Inspection program for shipboard testing and inspection survey documentation. \n",
+  "savedAt": "2026-11-30T12:24:37.608919+00:00"
+}

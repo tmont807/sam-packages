@@ -493,3 +493,10 @@
 | 2026-12-02 | 140PP027Q0045 | 53--Supply Keys and Cores Parkwide - Lake Mead National Recreation Are |  | Unrestricted | 0 |
 | 2026-12-04 | 140PP027Q0060 | S--Trash and Recycling Collection Services Lake Mead National Recreati |  | Unrestricted | 1 |
 | 2026-12-02 | N42158-27-RFPREQ-NNSY-900-0007 | Diesel Tank Part Cleanings | Portsmouth, VA | NONE | 1 |
+
+## 2026-11-30
+
+| Due | Notice | Title | Place | Set-aside | Files |
+|---|---|---|---|---|---|
+| 2026-12-07 | N3220527R0009 | Shipboard Automated Maintenance Management System (SAM M) |  | SBA | 2 |
+| 2026-12-04 | 2023H2-27-N-00001 | Mission Enabling Enforcement Services (MEES) -IRS-CI | DC | Unrestricted | 2 |

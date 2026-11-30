@@ -1302,3 +1302,9 @@
 | 2026-12-14 | SPE7LX27U1510 | 53--SEAL RING,METAL |  | Unrestricted | 1 |
 | 2026-12-14 | SPE4A627U0387 | 53--WASHER,LOCK |  | Unrestricted | 1 |
 | 2026-12-14 | SPE4A627U0385 | 53--NUT,SELF-LOCKING,PLATE |  | Unrestricted | 1 |
+
+## 2026-11-30
+
+| Due | Notice | Title | Place | Set-aside | Files |
+|---|---|---|---|---|---|
+| 2026-12-30 | W91CRB27Q0001 | Security Gate Maintenance and Repair Services Aberdeen Test Center, Ab | Aberdeen Proving Ground, MD | NONE | 4 |
