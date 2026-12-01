@@ -1,0 +1,36 @@
+{
+  "noticeId": "aac1a646ab8049a1a5f25f6e9df7e415",
+  "solicitationNumber": "N0010427QK011",
+  "title": "N0010427QK011 FW14 Dry Storage Battery",
+  "naics": "335910",
+  "type": "Solicitation",
+  "setAside": "NONE",
+  "due": "2027-01-05T19:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE NAVY > NAVSUP > NAVSUP WEAPON SYSTEMS SUPPORT > NAVSUP WSS MECHANICSBURG > NAVSUP WEAPON SYSTEMS SUPPORT MECH",
+  "contacts": [
+    {
+      "name": "Connor Fry 771-229-0440",
+      "email": "connor.b.fry.civ@us.navy.mil",
+      "phone": ""
+    }
+  ],
+  "files": [
+    {
+      "name": "1.04_TDP_PR27NB040_FW14 20261008.pdf",
+      "result": "failed: HTTP Error 401: Unauthorized"
+    },
+    {
+      "name": "27NB040_FW14_FY27 CDRLs Template_Revised 6-30-2026.pdf",
+      "result": "3535 KB"
+    },
+    {
+      "name": "3.01_RFQ_N0010427QK011.pdf",
+      "result": "827 KB"
+    }
+  ],
+  "kind": "solicitation",
+  "description": " NSN: 6140-01-334-0724 \n\n FW14 Dry Storage Battery \n\n Quantity: 20,010 Each \n\n  \n",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
+}

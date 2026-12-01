@@ -1,0 +1,37 @@
+{
+  "noticeId": "4f38aba0c3cc448bb280df7c8729beb9",
+  "solicitationNumber": "TSA25-04-0657",
+  "title": "TSA OTSS Recompetition",
+  "naics": "541330",
+  "type": "Sources Sought",
+  "setAside": "NONE",
+  "due": "2026-12-11T15:00:00+00:00",
+  "state": "VA",
+  "city": "Springfield",
+  "agency": "HOMELAND SECURITY, DEPARTMENT OF > TRANSPORTATION SECURITY ADMINISTRATION > SECURITY TECHNOLOGY",
+  "contacts": [
+    {
+      "name": "Joseph Furtek",
+      "email": "Joseph.Furtek@tsa.dhs.gov",
+      "phone": ""
+    },
+    {
+      "name": "DEHLIA MOORE",
+      "email": "Dehlia.Moore@tsa.dhs.gov",
+      "phone": ""
+    }
+  ],
+  "files": [
+    {
+      "name": "OTSS Supplemental RFI FE.pdf",
+      "result": "208 KB"
+    },
+    {
+      "name": "Attachment 1 - OTSS Statement of Work (Existing OTSS BPA).pdf",
+      "result": "1025 KB"
+    }
+  ],
+  "kind": "sources_sought",
+  "description": " TSA conducts various types of testing on Transportation Security Equipment (TSE ) that is used to screen passengers and baggage as well as on certain other equipment used by TSA, including Operational Testing. TSA currently purchases Operational Testing under a commercial single-award Blanket Purchase Agreement (BPA). \n\n TSA is issuing this supplemental Request for Information (hereinafter RFI) to obtain additional information to help TSA understand market capabilities. The original RFI was posted as notice TSA25-04-0500. \n",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
+}

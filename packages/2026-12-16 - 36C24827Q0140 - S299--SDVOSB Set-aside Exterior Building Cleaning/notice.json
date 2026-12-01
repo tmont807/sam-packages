@@ -1,11 +1,11 @@
 {
-  "noticeId": "0fe7fe9b03c243d7a0ecbb484ea6a95f",
+  "noticeId": "b0c7ab0b42464e909f76209f4e792071",
   "solicitationNumber": "36C24827Q0140",
   "title": "S299--SDVOSB Set-aside  Exterior Building Cleaning",
   "naics": "561990",
   "type": "Solicitation",
   "setAside": "Unrestricted",
-  "due": "2026-12-16T16:00:00+00:00",
+  "due": "2026-12-16T11:00:00+00:00",
   "state": "",
   "city": "",
   "agency": "VETERANS AFFAIRS, DEPARTMENT OF > VETERANS AFFAIRS, DEPARTMENT OF > 248-NETWORK CONTRACT OFFICE 8 (36C248)",
@@ -17,6 +17,10 @@
     }
   ],
   "files": [
+    {
+      "name": "36C24827Q0140 0001.docx",
+      "result": "17 KB"
+    },
     {
       "name": "Attachment D.3 LOS.pdf",
       "result": "292 KB"
@@ -35,6 +39,6 @@
     }
   ],
   "kind": "solicitation",
-  "description": "Exterior Building Cleaning Program\n",
-  "savedAt": "2026-11-25T12:19:30.411766+00:00"
+  "description": "Exterior Building Cleaning\n",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
 }

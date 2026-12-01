@@ -1,0 +1,32 @@
+{
+  "noticeId": "520a8c9e8eea49a4b2a149ddf9255350",
+  "solicitationNumber": "12012026",
+  "title": "Sources Sought - NGA Structural Engineering Services",
+  "naics": "541330",
+  "type": "Sources Sought",
+  "setAside": "Unrestricted",
+  "due": "2026-12-08T18:00:00+00:00",
+  "state": "VA",
+  "city": "Springfield",
+  "agency": "DEPT OF DEFENSE > NATIONAL GEOSPATIAL-INTELLIGENCE AGENCY (NGA) > NATL GEOSPATIAL-INTELLIGENCE AGENCY",
+  "contacts": [
+    {
+      "name": "Kenneth M. Lehrmann",
+      "email": "kenneth.m.lehrmann@nga.mil",
+      "phone": "3146760184"
+    }
+  ],
+  "files": [
+    {
+      "name": "Sources Sought.pdf",
+      "result": "162 KB"
+    },
+    {
+      "name": "Draft SOW_Armory Structural Analysis.pdf",
+      "result": "189 KB"
+    }
+  ],
+  "kind": "sources_sought",
+  "description": " See attached Sources Sought and Draft Statement of Work. \n",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
+}

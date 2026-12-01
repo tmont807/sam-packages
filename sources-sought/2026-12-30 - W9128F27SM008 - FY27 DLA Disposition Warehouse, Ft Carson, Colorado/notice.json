@@ -1,0 +1,45 @@
+{
+  "noticeId": "2660bcb90016434e99411d793ab3c9ff",
+  "solicitationNumber": "W9128F27SM008",
+  "title": "FY27 DLA Disposition Warehouse, Ft Carson, Colorado",
+  "naics": "236220",
+  "type": "Sources Sought",
+  "setAside": "Unrestricted",
+  "due": "2026-12-30T20:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE ARMY > USACE > NWD > W071 ENDIST OMAHA",
+  "contacts": [
+    {
+      "name": "Gloria Garside",
+      "email": "gloria.garside@usace.army.mil",
+      "phone": ""
+    },
+    {
+      "name": "Brittany Gull",
+      "email": "Brittany.C.Gull@usace.army.mil",
+      "phone": ""
+    }
+  ],
+  "files": [
+    {
+      "name": "b42f8abb457d4bf7a0ceb9cc34c16f5d",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "71b28ac516154c379a76b1f0e1c57a8b",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "4eed4a31fcfc4950b62d0097e510fc9e",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "9bf50a768dd9462e82a90517c72538a3",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "sources_sought",
+  "description": "FY27 DLA Disposition Warehouse at Fort. Carson, CO (Sources Sought # W9128F27SM008)This is a Market Intelligence / Sources Sought Notice for the FY27 DLA Disposition Warehouse project at Fort Carson, CO, conducted under 10 U.S.C. 2808a (Other Transaction Authority for Military Construction Projects). Please review the attached file for the full notice and details. ",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
+}

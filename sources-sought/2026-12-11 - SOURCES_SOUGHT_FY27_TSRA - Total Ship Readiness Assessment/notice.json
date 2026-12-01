@@ -1,0 +1,40 @@
+{
+  "noticeId": "25ce7669d4034cac95a508876a8bf872",
+  "solicitationNumber": "SOURCES_SOUGHT_FY27_TSRA",
+  "title": "Total Ship Readiness Assessment",
+  "naics": "541330",
+  "type": "Sources Sought",
+  "setAside": "SBA",
+  "due": "2026-12-11T17:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE NAVY > NAVSEA > REGIONAL MAINTENANCE CENTER > SOUTHEAST REGIONAL MAINT CENTER",
+  "contacts": [
+    {
+      "name": "Gary Murdock",
+      "email": "gary.w.murdock.civ@us.navy.mil",
+      "phone": "5014100770"
+    }
+  ],
+  "files": [
+    {
+      "name": "158f531f9504483698f3e8cf4eee3c77",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "c274d0569f99455e9add6cb4c620796a",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "0d811e3563224afab802ce599ecc21aa",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "12fdf5905b5c4826a08ee0594116d339",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "sources_sought",
+  "description": "Please see attached. ",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
+}

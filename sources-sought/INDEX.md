@@ -500,3 +500,29 @@
 |---|---|---|---|---|---|
 | 2026-12-07 | N3220527R0009 | Shipboard Automated Maintenance Management System (SAM M) |  | SBA | 2 |
 | 2026-12-04 | 2023H2-27-N-00001 | Mission Enabling Enforcement Services (MEES) -IRS-CI | DC | Unrestricted | 2 |
+
+## 2026-12-01
+
+| Due | Notice | Title | Place | Set-aside | Files |
+|---|---|---|---|---|---|
+| 2026-12-08 | HERO-FY27-Industry-Day | Hanscom’s Execution & Rapid Operations (HERO)- Industry Day | Hanscom AFB, MA | NONE | 1 |
+| 2026-12-16 | DARC-SABER | Sources Sought Notice Defense, Aerospace & Range Construction — Simpli | Lompoc, CA | Unrestricted | 0 |
+| 2026-12-14 | 47PB5327R0001 | SOURCES SOUGHT NOTICE for Construction Services for the William J. Hol | Oklahoma City, OK | Unrestricted | 0 |
+| 2026-12-15 | W9123627X1CZE | Norfolk Coastal Storm Risk Management CMS | Norfolk, VA | Unrestricted | 1 |
+| 2026-12-30 | W9128F27SM008 | FY27 DLA Disposition Warehouse, Ft Carson, Colorado |  | Unrestricted | 4 |
+| 2026-12-09 | W912DR27R1CZC | Sources Sought NRL Roof Replacements (multiple buildings) |  | SBA | 4 |
+| 2026-12-14 | 36C25527Q0064 | H112--36C255-27-AP-0643 Fire Sprinkler Testing for Marion VAHCS Marion | Marion, IL | Unrestricted | 2 |
+| 2026-12-11 | W91QV127S1017 | Equipment Hauling Disposition Services via Flatbed Trailer | VA | SBA | 0 |
+| 2026-12-08 | 12012026 | Sources Sought - NGA Structural Engineering Services | Springfield, VA | Unrestricted | 2 |
+| 2026-12-11 | TSA25-04-0657 | TSA OTSS Recompetition | Springfield, VA | NONE | 2 |
+| 2026-12-11 | SOURCES_SOUGHT_FY27_TSRA | Total Ship Readiness Assessment |  | SBA | 4 |
+| 2026-12-15 | DAS-RPAXXX1 | RPA IT Planning Solution | Washington, DC | Unrestricted | 1 |
+| 2026-12-07 | 70T01027I8403N004 | Transportation Security Administration (TSA) Online Learning Center (O |  | Unrestricted | 2 |
+| 2026-12-14 | FA4600B1000MX | B1000 Facility Maintenance and Repair | NE | NONE | 4 |
+| 2026-12-16 | HT9427MCDMDisposal | Disposal Services for Medical Chemical Defense Materiel |  | NONE | 1 |
+| 2026-12-21 | 697DCK-27-R-00067 | FAA Environmental Cleanup (ECU) National IDIQ |  | NONE | 0 |
+| 2026-12-14 | SS-FSA-27-011 | Federal Human Resource Training Courses | Parkersburg, WV | SBA | 1 |
+| 2026-12-07 | HT940827QE019  | Request for Information - Steris Equipment Maintenance | TX | Unrestricted | 1 |
+| 2026-12-21 | 36C26027Q0142 | J065--GE Healthcare Imaging Systems Service | Boise, ID | Unrestricted | 3 |
+| 2026-12-15 | N4008527R0058 | Crane Maintenance | Camp Lejeune, NC | Unrestricted | 1 |
+| 2026-12-07 | N6883627KBMAINT | SUBASE KINGS BAY GALLEY EQUIPMENT MAINTENANCE | Kings Bay, GA | SBA | 1 |

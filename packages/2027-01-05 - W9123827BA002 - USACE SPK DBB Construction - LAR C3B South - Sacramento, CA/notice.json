@@ -1,5 +1,5 @@
 {
-  "noticeId": "717b0d723fec4f4493b6c13b506733b8",
+  "noticeId": "607782e9bfae44fc866f005d85fc7203",
   "solicitationNumber": "W9123827BA002",
   "title": "USACE SPK DBB Construction - LAR C3B South - Sacramento, CA",
   "naics": "237990",
@@ -17,6 +17,14 @@
     }
   ],
   "files": [
+    {
+      "name": "Site Visit Agenda - 27BA002 LAR C3BS - 20261130.pdf",
+      "result": "651 KB"
+    },
+    {
+      "name": "Site Visit Sign-in Sheet - 27BA002 LAR C3BS - 20261130.pdf",
+      "result": "382 KB"
+    },
     {
       "name": "e1716da7f1c846dea87b8f0a1e3c66f8",
       "result": "failed: HTTP Error 400: Bad Request"
@@ -36,5 +44,5 @@
   ],
   "kind": "solicitation",
   "description": "***Amendment 0001 has been issued*** USACE SPK requires Design-Bid-Build construction services along the Lower American River (LAR), known as Contract 3B (C3B) South, to include excavating, placement, and regrading of material on the riverbank slope and levee embankment, installation of soil-filled rock slope protection on the waterside levee face and riverbank, soil and rock placement to construct river toe protection and planting bench features, instream wood structure placement on the planting benches, construction of buried launchable trench features in the overbank, tie-in of erosion protection elements to existing rock revetment features, providing temporary erosion control for stabilization of disturbed soil areas, and import and placement of riprap from Watt Avenue, upstream to near Mayhew Drain in Sacramento, California (CA).North American Industry Classification System (NAICS) code: 237990, Other Heavy and Civil Engineering Construction.Product or Service Code: Y1LC, Construction of Tunnels and Subsurface Structures.Small Business Administration (SBA) size standard: $45,500,000.00 annual revenue.The target price range is estimated to be $45,000,000.00 to $60,000,000.00.Requirement is a total (100%) Small Business Set-Aside. ",
-  "savedAt": "2026-11-21T11:59:34.290119+00:00"
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
 }

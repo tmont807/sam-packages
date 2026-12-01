@@ -1,0 +1,41 @@
+{
+  "noticeId": "1ed728c3d34148669d93f4f93c8bc18d",
+  "solicitationNumber": "N4008027R0559",
+  "title": "P-9332, Design-Build, Support Facility Replacement",
+  "naics": "236220",
+  "type": "Solicitation",
+  "setAside": "Unrestricted",
+  "due": "2027-01-27T19:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE NAVY > NAVFAC > NAVFAC ATLANTIC CMD > NAVFAC WASHINGTON > NAVFACSYSCOM WASHINGTON",
+  "contacts": [
+    {
+      "name": "TRE'VON Taylor",
+      "email": "trevon.r.taylor@navy.mil",
+      "phone": "2024490395"
+    },
+    {
+      "name": "Lindsay Brown",
+      "email": "lindsay.m.brown14.civ@us.navy.mil",
+      "phone": ""
+    }
+  ],
+  "files": [
+    {
+      "name": "94dfd1cf133e41ad9bbb00ded2517aec",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "ab59b5f0a2704c63b6f8ebcc4e4cd37e",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "256268490ca349468ee250b821af7ffa",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": " P-9332, DESIGN BUILD, SUPPORT FACILITY REPLACEMENT, WALTER REED NATIONAL MILITARY MEDICAL CENTER (WRNMMC), BETHESDA, MD. PLEASE NOTE: THIS TASK ORDER IS SET ASIDE FOR THE FOLLOWING LARGE-SACLE U.S MILITARY PROJECTS MACC HOLDERS: N40080261009/1010/1011/1012/1013/1014/1020/1021 INDEFINITE DELIVERY/INDEFINITIE QUANTITIY CONTRACTS \n",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
+}

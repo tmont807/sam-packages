@@ -1308,3 +1308,96 @@
 | Due | Notice | Title | Place | Set-aside | Files |
 |---|---|---|---|---|---|
 | 2026-12-30 | W91CRB27Q0001 | Security Gate Maintenance and Repair Services Aberdeen Test Center, Ab | Aberdeen Proving Ground, MD | NONE | 4 |
+
+## 2026-12-01
+
+| Due | Notice | Title | Place | Set-aside | Files |
+|---|---|---|---|---|---|
+| 2026-12-16 | 12443927Q0023 | West Banks Timber Sale Preparation - Chippewa NF | Deer River, MN | SBA | 10 |
+| 2027-01-04 | 12443927Q0036 | East Zone Wild Parsnip NNIS Treatment Chequamegon-Nicolet NF | Lakewood, WI | SBA | 6 |
+| 2026-12-08 | 140FF027Q0060 | Z--WI-NECEDAH NWR-ALBREIT LATERAL DITCH FILL |  | SBA | 7 |
+| 2027-01-06 | W91238279A003 | Space Force Resilient Operation Centers | Sacramento, CA | NONE | 3 |
+| 2026-12-21 | 140PP027R0001 | Z--Request for Proposal EFMO 224159 318539, Rehabilit |  | Unrestricted | 24 |
+| 2027-01-14 | N6945027R0008 | P233 Air Traffic Control Tower And Flight Simulator Training Facility |  | Unrestricted | 4 |
+| 2027-01-27 | N4008027R0559 | P-9332, Design-Build, Support Facility Replacement |  | Unrestricted | 3 |
+| 2026-12-14 | FA664827R0001 | Design-Build Renovation of Building 164, Outdoor Recreation Center, Ho | Homestead, FL | Unrestricted | 29 |
+| 2026-12-10 | W50S8R27BA002 | B422 BREAKROOM, B300 BDOC | Mansfield, OH | SBA | 34 |
+| 2027-01-07 | W9127S27RA018 | FY27 DHA Medical IDBIO MATOC 6.0 |  | SBP | 4 |
+| 2026-12-29 | 36C25527R0012 | 657-26-102JC FCA Replace Various Roofs on BLDG 1, JC FY27 NRM VISN BAS |  | Unrestricted | 4 |
+| 2026-12-08 | W912QR279A005 | United States Space Force Integration Facility |  | Unrestricted | 4 |
+| 2027-01-11 | 47PB5126R0018 | General Construction Services for Elevator Modernization at the Thurgo | New York, NY | NONE | 30 |
+| 2026-12-22 | 36C24726R0137_1 | Z2DA--FY27 NRM 557-23-104 Replace Boiler Plant Steam Boilers Construct |  | Unrestricted | 8 |
+| 2027-01-08 | 140PP027R0005 | Y--GRCA 318719 North Rim & Springs Rehabilitation Pro |  | Unrestricted | 57 |
+| 2026-12-09 | 140FGA26R0044 | Y--White Horse Hill National Game Preserve Water Main |  | SBA | 10 |
+| 2027-01-05 | W912HP27RA014 | DLA DDCN Grounds and Pavement Maintenance Building 154 Cherrypoint, NC |  | SBA | 4 |
+| 2027-01-07 | 6982AF27B000009 | CO BR UCPO Blue Mesa Road(1) Blue Mesa Road | Gunnison, CO | SBA | 7 |
+| 2026-12-15 | 693C73-27-B-000003 | Northeast Region Pavement and Bridge Preservation Construction - NP NE | NY | SBA | 11 |
+| 2027-01-07 | 70Z50527B0000121 | ATON Repair & Replace Work in the San Francisco Area | San Francisco, CA | SBA | 11 |
+| 2026-12-14 | W912HY27RA001 | Houston Ship Channel (HSC) Expansion Channel Improvement Project (ECIP |  | Unrestricted | 6 |
+| 2027-01-05 | W9123827BA002 | USACE SPK DBB Construction - LAR C3B South - Sacramento, CA |  | SBA | 6 |
+| 2026-12-15 | 140D0427RP001 | NAMA 326209 East Potomac Seawall Design Build |  | Unrestricted | 8 |
+| 2026-12-08 | W911WN27QA004 | Borough of Millvale, Pennsylvania, Local Protection Project (LPP) PL84 |  | SBA | 4 |
+| 2026-12-09 | W912P926RA004 | LOCK AND DAM 25 NEW 1,200 FT LOCK NAVIGATION AND ECOSYSTEM SUSTAINABIL |  | Unrestricted | 4 |
+| 2026-12-09 | W912HP26RA033 | FY26 Clouter Creek Middle and Highway Cell Diking |  | SBA | 4 |
+| 2027-01-04 | W912EF27BA001 | Dworshak Powerhouse Roof Replacement | ID | Unrestricted | 4 |
+| 2026-12-15 | 1240BE27Q0025 | Research Triangle Park Forestry Sciences Laboratory HVAC Repair | Durham, NC | SBA | 5 |
+| 2027-01-04 | 140LL027Q0020 | NHTIC HEATING COOLING PUMPS 2026 2027 |  | SBA | 5 |
+| 2026-12-15 | 1333MG27Q0003 | Chilled Water System Repairs | Charleston, SC | SBA | 4 |
+| 2026-12-15 | N6893627Q0018 | Flooring Installation and Repainting |  | SBA | 7 |
+| 2026-12-15 | 89503511102026 | SEPA PARKING LOT REPAVING AND REPAIRS | Elberton, GA | NONE | 12 |
+| 2026-12-14 | 140LL027Q0040 | Y--WHITTAKER CREEK REC SITE GATE REPAIR |  | SBA | 6 |
+| 2026-12-31 | N0010427QUA60 | COOLER,AIR |  | Unrestricted | 1 |
+| 2026-12-11 | SPE8E827T0916 | 44--COOLER,FLUID,INDUSTRIA |  | SBA | 1 |
+| 2026-12-30 | N0010426QYAHV | 53--SCREW,MACHINE |  | Unrestricted | 4 |
+| 2026-12-15 | SPE7L327U0501 | 53--SERVICE KIT,COMPLET |  | SBA | 1 |
+| 2026-12-15 | SPE7LX27U1593 | 53--PACKING WITH RETAINER |  | Unrestricted | 1 |
+| 2026-12-11 | SPE7M227T1088 | 53--RETAINER,SEAL |  | SBA | 1 |
+| 2026-12-15 | SPE7L327U0498 | 53--COVER,ACCESS |  | SBA | 1 |
+| 2026-12-15 | SPE4A627U0397 | 53--BOLT,MACHINE |  | SBA | 1 |
+| 2026-12-15 | SPE4A627U0395 | 53--PIN-RIVET |  | Unrestricted | 1 |
+| 2026-12-15 | SPE4A627U0394 | 53--BOLT,SHEAR |  | Unrestricted | 1 |
+| 2026-12-11 | SPRMM126QKH88 | TRANSMITTER,PRESSUR |  | Unrestricted | 3 |
+| 2026-12-31 | N0010427QBD52 | GAGE,PRESSURE,DIAL |  | Unrestricted | 1 |
+| 2027-01-05 | N0010427QK011 | N0010427QK011 FW14 Dry Storage Battery |  | NONE | 3 |
+| 2026-12-11 | SPE7L727Q0236 | 61--BATTERY,STORAGE |  | Unrestricted | 1 |
+| 2026-12-10 | SPE7L727Q0351 | 61--BATTERY ASSEMBLY |  | SBA | 1 |
+| 2026-12-11 | SPE7L727T0873 | 61--BATTERY ASSEMBLY |  | Unrestricted | 1 |
+| 2026-12-11 | SPE7L727T0867 | 61--BATTERY,NONRECHARGEABL |  | Unrestricted | 1 |
+| 2026-12-11 | SPE7L727Q0325 | 61--BATTERY ASSEMBLY |  | SBA | 1 |
+| 2026-12-11 | SPE7L727Q0330 | 61--BATTERY,STORAGE |  | SBA | 1 |
+| 2026-12-11 | SPE7L727Q0338 | 61--BATTERY,STORAGE |  | SBA | 1 |
+| 2026-12-11 | SPE7L127T6239 | 61--BATTERY,STORAGE |  | SBA | 1 |
+| 2026-12-11 | 36C78627Q0001 | W023-- Northwoods National Cemetery Office Trailer Lease |  | Unrestricted | 3 |
+| 2026-12-14 | 36C26227Q0175 | W065--RFQ SBAR APPROVED BED RENTAL WD WD EXEMPT | Tucson | Unrestricted | 5 |
+| 2026-12-29 | 69056727Q000005 | Modular Buildings & Restroom Rental with Ancillary Services | WA | NONE | 12 |
+| 2027-01-29 | W912WJ27RA001 | Architectural-Engineering Services for Hazardous, Toxic, and Radioacti |  | Unrestricted | 9 |
+| 2027-01-08 | FA487727R0002 | AE IDIQ 2027 Request for Qualifications Davis Monthan Air Force Base |  | SBA | 7 |
+| 2026-12-30 | 140LL027Q0026 | PR NORCAL EDEN VALLY ROADS ASSESSMENT |  | SBA | 3 |
+| 2026-12-11 | 70Z0L3227Q20190002 | U.S. Coast Guard Air Station Port Angeles Annual Fire Suppression & Sy | Port Angeles, WA | SBA | 6 |
+| 2026-12-09 | 140A1627Q0108 | Y--Fort Peck JDC Fire Alarm System Upgrade |  | Unrestricted | 4 |
+| 2026-12-08 | W9123827QA001 | Pine Flat Rodent Abatement | Piedra, CA | SBA | 4 |
+| 2026-12-16 | N4523A27Q1305 | FALCONER SERVICES FOR BIRD ABATEMENT | Bremerton, WA | SBA | 2 |
+| 2026-12-18 | 36C25227Q0064 | F105--Integrated Pest Control Services for the Oscar G Johnson VA Hosp |  | Unrestricted | 1 |
+| 2026-12-14 | 1305M327Q0054 | Janitorial Services for the Hastings WFO | Hastings, NE | SBA | 5 |
+| 2026-12-10 | 1305M327Q0065 | S--Non-personal janitorial svcs for NWS Lousiville KY |  | SBA | 4 |
+| 2026-12-10 | 1305M327Q0032 | Non-personal janitorial svcs for NWS Goodland KS |  | SBA | 3 |
+| 2026-12-08 | 1240BE27Q0023  | S - Janitorial Services PNW Wenatchee Forestry Sciences Laboratory | Wenatchee, WA | SBA | 8 |
+| 2026-12-18 | W912QR27QA002 | Cecil M Harden Mowing and Maintenance Services | Rockville, IN | SBA | 13 |
+| 2026-12-16 | 36C24827Q0163 | S299--SDVOSB Set-aside Exterior Building Cleaning |  | Unrestricted | 4 |
+| 2026-12-16 | 36C24827Q0140 | S299--SDVOSB Set-aside Exterior Building Cleaning |  | Unrestricted | 5 |
+| 2026-12-23 | 1333ND27Q0005 | Procurement of a Smoke Remediation Cleaning Service Contract | Gaithersburg, MD | Unrestricted | 1 |
+| 2026-12-14 | 70ZL1427Q0000007 | U.S. Coast Guard Cutter & Boat Tank and Piping Cleaning Services | Boston, MA | NONE | 4 |
+| 2026-12-11 | N0060427Q4008 | TOTAL SAILOR FIT TO FIGHT (TSFTF) WORKSHOPS RESILIENCE KEYNOTE SPEAKER | JBPHH, HI | SBA | 4 |
+| 2026-12-08 | W912L527QA101 | Regional Training Institute (RTI) Food Catering Service |  | SBA | 4 |
+| 2026-12-16 | FA825027QB006 | Repair of Radio Frequency Rotary Coupler NSN 5985015990361 for the JTE |  | Unrestricted | 14 |
+| 2026-12-14 | PCA-NIA-12954 | Zeiss Service Agreement | Brooklyn, MD | NONE | 1 |
+| 2026-12-20 | HT940627QE009 | PA System Maintenance for NMC Portsmouth and Outlying Clinics located  | Portsmouth, VA | SBA | 3 |
+| 2026-12-30 | FA825027QB002 | REPAIR SERVICES JTE PROGRAM |  | NONE | 7 |
+| 2026-12-17 | FA302927Q0002 | Vance AFB and Kegelman AAF Fire Extinguisher BPA |  | Unrestricted | 5 |
+| 2026-12-10 |  FA812527Q0009 | Med. Press. Pump Module Motor Rebuild | Tinker AFB, OK | SBA | 6 |
+| 2027-01-11 | 030ADV27Q0045 | Maintenance and Repair of Material Handling Equipment | Washington, DC | Unrestricted | 2 |
+| 2026-12-15 | FA480027Q0007 | JECC Generator Preventative Maintenance |  | SBA | 4 |
+| 2026-12-14 | FA460826QS053 | Gate Valve Frame Replacement | Barksdale AFB, LA | NONE | 4 |
+| 2026-12-09 | N6833527Q1037 | Crane Hoist and Conductor Bar Upgrade | Joint Base MDL, NJ | SBA | 19 |
+| 2026-12-14 | W519TC27T3011 | Blanket Purchase Agreement (BPA) for CNC Machine Repair, Parts, Progra | KY | SBA | 6 |
+| 2026-12-09 | 36C25027Q0018 | S209--EMS- CBOC LINEN CONTRACT |  | Unrestricted | 1 |

@@ -1,0 +1,40 @@
+{
+  "noticeId": "d4333af3c4c14d898b04489051fd1eb1",
+  "solicitationNumber": "W912DR27R1CZC",
+  "title": "Sources Sought NRL Roof Replacements (multiple buildings)",
+  "naics": "238160",
+  "type": "Sources Sought",
+  "setAside": "SBA",
+  "due": "2026-12-09T15:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE ARMY > USACE > NAD > W2SD ENDIST BALTIMORE",
+  "contacts": [
+    {
+      "name": "Paul Kurzer",
+      "email": "paul.j.kurzer@usace.army.mil",
+      "phone": "4109626749"
+    }
+  ],
+  "files": [
+    {
+      "name": "a57ba77214024e25b93c25a8fbce80b7",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "62a1fa0ebc554a0ba6dcada1c73880ac",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "088d9ab497e14602be95806ae3662673",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "a7e8999e0ed34c92af0fbbaf21343eb6",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "sources_sought",
+  "description": "The U.S. Army Corps of Engineers (USACE), Baltimore District, is conducting market research to identify qualified, experienced, and capable contractors (with a focus on small business set-asides) capable of performing a comprehensive, multi-facility roof replacement project at the Naval Research Laboratory (NRL) in Washington, D.C.  This project involves five critical structures (Buildings 30, 52, 54, 60, and 226) with an estimated total roof replacement footprint of approximately 87,120 net square feet. ",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
+}

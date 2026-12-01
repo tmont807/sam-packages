@@ -1,0 +1,44 @@
+{
+  "noticeId": "bea5c47dc93547f5a410da2609424d49",
+  "solicitationNumber": "1305M327Q0054",
+  "title": "Janitorial Services for the Hastings WFO",
+  "naics": "561720",
+  "type": "Solicitation",
+  "setAside": "SBA",
+  "due": "2026-12-14T21:00:00+00:00",
+  "state": "NE",
+  "city": "Hastings",
+  "agency": "COMMERCE, DEPARTMENT OF > NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION > DEPT OF COMMERCE NOAA",
+  "contacts": [
+    {
+      "name": "HARTMAN, HANNAH",
+      "email": "HANNAH.HARTMAN@NOAA.GOV",
+      "phone": ""
+    }
+  ],
+  "files": [
+    {
+      "name": "Sol_1305M327Q0054.pdf",
+      "result": "375 KB"
+    },
+    {
+      "name": "Attachment_1_-_SOW_Hastings_Janitorial.pdf",
+      "result": "178 KB"
+    },
+    {
+      "name": "Attachment_2_-_WD_Hastings_NE_2015-5357.pdf",
+      "result": "42 KB"
+    },
+    {
+      "name": "Quote Submission Google Form",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "Question Submission Google Form",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": " Request for Quote (RFQ) 1305M327Q0054 \n\n Janitorial services for Hastings Weather Forecast Office in Hastings, NE \n\n Questions due via Google Form linked below by&nbsp;7 December 2026 at 1200 PT \n\n Quotes due via Google Form linked below by&nbsp;14 December 2026 at 1300 PT \n",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
+}

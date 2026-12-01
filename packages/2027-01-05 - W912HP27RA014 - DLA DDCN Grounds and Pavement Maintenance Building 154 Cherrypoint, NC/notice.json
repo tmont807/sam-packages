@@ -1,0 +1,40 @@
+{
+  "noticeId": "898445786d0d419589776078cb74eff2",
+  "solicitationNumber": "W912HP27RA014",
+  "title": "DLA DDCN Grounds and Pavement Maintenance Building 154 Cherrypoint, NC",
+  "naics": "237310",
+  "type": "Combined Synopsis/Solicitation",
+  "setAside": "SBA",
+  "due": "2027-01-05T19:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE ARMY > USACE > SAD > US ARMY ENGINEER DISTRICT CHARLESTO",
+  "contacts": [
+    {
+      "name": "Tesha Doyle",
+      "email": "tesha.h.doyle@usace.army.mil",
+      "phone": "2053002819"
+    }
+  ],
+  "files": [
+    {
+      "name": "dec691ba0c25430eadfed5308a041ada",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "7a06b672896347c1b368006442685e49",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "d13c3035671a444e92f60ef8574ddbb3",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "92548bad08b747298b86cd5c8dcf5f4c",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": "The contractor shall provide complete, performance-based asphalt pavement surface maintenance services that result in a structurally sound, durable, and safe paved surface capable of supporting heavy transport vehicles and loading-dock traffic. All services must ensure positive drainage away from adjacent structures, flush and code-compliant transitions at concrete interfaces, and compliance with federal safety regulations and local installation standards. The Contractor shall determine the appropriate means, methods, materials, and depths necessary to achieve these outcomes based on its own site assessment. ",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "noticeId": "b772f1f0d72d45dc90ac91c8e4044f63",
+  "solicitationNumber": "W911WN27QA004",
+  "title": "Borough of Millvale, Pennsylvania, Local Protection Project (LPP) PL84-99 Rehabilitation",
+  "naics": "237990",
+  "type": "Solicitation",
+  "setAside": "SBA",
+  "due": "2026-12-08T16:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE ARMY > USACE > LRD > W072 ENDIST PITTSBURGH",
+  "contacts": [
+    {
+      "name": "Mario TAORMINA",
+      "email": "Mario.Taormina@usace.army.mil",
+      "phone": "4123957256"
+    },
+    {
+      "name": "Connie L. Ferguson",
+      "email": "Connie.L.Ferguson@usace.army.mil",
+      "phone": "4123957551"
+    }
+  ],
+  "files": [
+    {
+      "name": "654cd85f5b6a47c2b2cff49896562dfb",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "17052a9f29a24597a6d859a8d5eee83b",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "f9dd66bdee694bce97464032213f0c2c",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "13700515d99440cd9be9ce412b04ccb1",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": "The Millvale LPP was constructed by U.S. Army Corps of Engineers (USACE) in 1980 under the authority of Section 205 of the Flood Control Act of 1948 as amended. The project consists of about 6,200 feet of channel improvement including concrete gravity retaining walls, concrete wall supports, anchored concrete toe blocks, concrete cap walls, stone-filled gabion mattresses, flap gates and access ramps. The LPP is an urban Flood Control Work (FCW), and it is not a multipurpose project. Heavy rains from 1-12 April 2024 caused flooding which damaged the Project within Girtys Run, including bank erosion, shoaling, erosion of the improved channel, ruptured gabion baskets, washed-out concrete buttresses, and erosion of grouted riprap. Of particular concern are the washed-out buttresses which have migrated to the center of the improved channel, impeding streamflow. If the buttresses are not removed and stream bank improvements continue to deteriorate, there is a risk that debris will continue to accumulate and could ultimately damage the channel downstream of the impediment. To address these damages, Allegheny County requested rehabilitation assistance from USACE through the PL 84-99 program, which authorizes USACE to rehabilitate eligible Federal and non-Federal LPPs damaged or destroyed by floods. An agreement was signed on 6 August 2025 between the Borough of Millvale and USACE to complete the necessary repairs. The work is to be completed within 365 calendar days after written Notice to Proceed (NTP). The Anticipated Construction Cost is between $300,000.00 and $350,000.00. The North American Industrial Classification Code (NAICS) is 237990 - Other Heavy and Civil Engineering Construction. The Small Business Size Standard is $45,000,000.00. Any resultant award will be for one (1) Firm-Fixed-Price (FFP) Purchase Order. The anticipated award date is 22 December 2026. The basis of award will be of best value to the Government. Quotes will be evaluated in accordance with (IAW) RFO Part 13 and 36, price and past performance. The Government reserves the right to reject any quotes that exceed available funds for this requirement. Information regarding the U.S. Army Corps of Engineers process for settling requests for equitable adjustments and duration goals to achieve definitization of equitable adjustments for change orders under construction contracts can be found by going to https://www.usace.army.mil/Strategic-Partnerships/Partnering/mod/129895/details/443/ then scrolling down on right hand side of page by clicking on View FFP Contract Changes Playbook Here. ",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
+}

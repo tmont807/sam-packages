@@ -1,0 +1,40 @@
+{
+  "noticeId": "a42c613eb30a4984a9a2cdbf61d2d2a7",
+  "solicitationNumber": "N6945027R0008",
+  "title": "P233 Air Traffic Control Tower And Flight Simulator Training Facility",
+  "naics": "236220",
+  "type": "Solicitation",
+  "setAside": "Unrestricted",
+  "due": "2027-01-14T19:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE NAVY > NAVFAC > NAVFAC ATLANTIC CMD > NAVFAC SOUTHEAST > NAVFACSYSCOM SOUTHEAST",
+  "contacts": [
+    {
+      "name": "Meaghan Pabon",
+      "email": "meaghan.m.pabon.civ@us.navy.mil",
+      "phone": ""
+    }
+  ],
+  "files": [
+    {
+      "name": "a631a0627dac480e8dbde7fd5998e5f9",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "26c0c0d25cf84c9fb91f53cf3888119e",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "d987027b7c0c42f8bb329ab649f6ad1d",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "7668e67d8bdb4695aae6d272d1abbfcd",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": "This Design-Bid-Build project will construct a new Air Traffic Control Tower and adjacent Flight Simulator Facility. Project includes all utilities, site improvements, pavements, elevator, backup generator, and all necessary work for a complete and usable facility. Project will comply with Department of Defense Antiterrorism/Force Protection requirements per Unified Facilities Criteria 4-010-01 and Unified Facilities Criteria 3-600-01.A Bid Option is included for the demolition of Buildings 4209 and 4230, to include site grading and the installation of a security fence.  ",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
+}

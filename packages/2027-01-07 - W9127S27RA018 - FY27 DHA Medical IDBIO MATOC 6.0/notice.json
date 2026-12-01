@@ -1,0 +1,45 @@
+{
+  "noticeId": "e791269c16cc440491d972e8da1e975e",
+  "solicitationNumber": "W9127S27RA018",
+  "title": "FY27 DHA Medical IDBIO MATOC 6.0",
+  "naics": "236220",
+  "type": "Solicitation",
+  "setAside": "SBP",
+  "due": "2027-01-07T19:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE ARMY > USACE > SWD > W076 ENDIST LITTLE ROCK",
+  "contacts": [
+    {
+      "name": "Terry Shaw",
+      "email": "terry.l.shaw@usace.army.mil",
+      "phone": "5013401040"
+    },
+    {
+      "name": "Heather Motzer",
+      "email": "Heather.Motzer@usace.army.mil",
+      "phone": "501-340-1015"
+    }
+  ],
+  "files": [
+    {
+      "name": "4d0dd24f83a54d739f3073f7cc83d1a2",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "b03db6b2b645456699368bed0339ccc5",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "ed6609fa10514bee8d09d58edc3478ce",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "494a977925ed4ba5b531a44eb2224634",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": "FY27 DHA MEDICAL IDBIO MATOC 6.0: INDEFINITE DELIVERY/INDEFINITE QUANTITY (IDIQ), MULTIPLE AWARD TASK ORDER CONTRACT (MATOC) FOR DESIGN-BUILD CONSTRUCTION IN SUPPORT OF THE DEFENSE HEALTH AGENCY (DHA) THROUGHOUT CONUS AND OCONUS AND OTHER CUSTOMERS WITHIN SOUTHWESTERN DIVISION (CESWD) BOUNDARIES THAT MAY HAVE HEALTHCARE FACILITY NEEDS. PERIOD OF PERFORMANCE IS SEVEN (7) YEARS. ",
+  "savedAt": "2026-12-01T13:23:59.939196+00:00"
+}
