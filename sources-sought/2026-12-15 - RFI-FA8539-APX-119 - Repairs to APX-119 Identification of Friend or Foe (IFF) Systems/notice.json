@@ -1,0 +1,33 @@
+{
+  "noticeId": "db58fe98721b4cf4a177f4f2d801a1a7",
+  "solicitationNumber": "RFI-FA8539-APX-119",
+  "title": "Repairs to APX-119 Identification of Friend or Foe (IFF) Systems",
+  "naics": "811210",
+  "type": "Sources Sought",
+  "setAside": "NONE",
+  "due": "2026-12-15T20:30:00+00:00",
+  "state": "MD",
+  "city": "Aberdeen Proving Ground",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE AIR FORCE > AIR FORCE MATERIEL COMMAND > AIR FORCE SUSTAINMENT CENTER > FA8539  AFSC PZABA",
+  "contacts": [
+    {
+      "name": "Zachary Bressler",
+      "email": "zachary.bressler@us.af.mil",
+      "phone": "3124720000"
+    },
+    {
+      "name": "Nikita Hicks",
+      "email": "nikita.hicks@us.af.mil",
+      "phone": ""
+    }
+  ],
+  "files": [
+    {
+      "name": "NSN ADD RFI APX-119 10-29-2026.pdf",
+      "result": "217 KB"
+    }
+  ],
+  "kind": "sources_sought",
+  "description": " The Government is conducting market research to identify potential sources that possess the repair data, expertise, capabilities, and experience to meet qualification requirements to repair the APX-119 Identification of Friend or Foe (IFF) Systems. The level of security clearance and amount of foreign participation in this requirement has not been determined. \n\n The APX-119 IFF Systems, located in the aircraft&#39;s avionics bay, provide the interface between the aircraft&#39;s identification system and air traffic control, as well as friendly forces. This capability allows the aircraft to be identified as a friendly force and provides the aircrew with situational awareness of surrounding aircraft. \n\n  \n",
+  "savedAt": "2026-12-02T13:25:46.416854+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "noticeId": "f39ef87f0c7a40b89138623fa474e142",
+  "solicitationNumber": "FA330027SSPCTT",
+  "title": "Pre-Command Team Training Sources Sought",
+  "naics": "561920",
+  "type": "Sources Sought",
+  "setAside": "SBA",
+  "due": "2026-12-11T18:00:00+00:00",
+  "state": "AL",
+  "city": "Montgomery",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE AIR FORCE > AIR EDUCATION AND TRAINING COMMAND > FA3300  42 CONS CC",
+  "contacts": [
+    {
+      "name": "SSgt Bryant Nguyen",
+      "email": "bryant.nguyen@us.af.mil",
+      "phone": "3349535755"
+    },
+    {
+      "name": "LaChandra Thompson",
+      "email": "lachandra.thompson@us.af.mil",
+      "phone": "3349536569"
+    }
+  ],
+  "files": [
+    {
+      "name": "Sources Sought SAM.GOV PCTT 27D.pdf",
+      "result": "208 KB"
+    },
+    {
+      "name": "PWS - PCTT Draft.pdf",
+      "result": "202 KB"
+    }
+  ],
+  "kind": "sources_sought",
+  "description": " The 42d Contracting Squadron, Maxwell AFB, AL is requesting information from industry to assist in finalizing the acquisition strategy to purchase and provide Commercial Space and Logistical Support Services for a Pre-Command Team Training Course on behalf of the Eaker Center here at Maxwell AFB. The Government is seeking information from industry to assist in determining what types of services and capabilities are available in the market for this type of requirement outlined in the attached DRAFT PWS. \n",
+  "savedAt": "2026-12-02T13:25:46.416854+00:00"
+}

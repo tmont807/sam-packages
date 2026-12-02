@@ -1,0 +1,364 @@
+{
+  "noticeId": "9d439e39a5fc4baf89f8d6979903ab0c",
+  "solicitationNumber": "N6247027R0017",
+  "title": "Base Operations Support Services For NSA Annapolis and US Naval Academy, Annapolis, Maryland",
+  "naics": "561210",
+  "type": "Solicitation",
+  "setAside": "SBA",
+  "due": "2027-02-02T19:00:00+00:00",
+  "state": "MD",
+  "city": "Annapolis",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE NAVY > NAVFAC > NAVFAC ATLANTIC CMD > NAVFACSYSCOM ATLANTIC",
+  "contacts": [
+    {
+      "name": "Weston Polen",
+      "email": "weston.c.polen.civ@us.navy.mil",
+      "phone": ""
+    }
+  ],
+  "files": [
+    {
+      "name": "Solicitation - N6247027R0017.pdf",
+      "result": "487 KB"
+    },
+    {
+      "name": "0100000 C General Information.pdf",
+      "result": "103 KB"
+    },
+    {
+      "name": "0200000 C Management and Administration.pdf",
+      "result": "424 KB"
+    },
+    {
+      "name": "1502000 C Facility Investment.pdf",
+      "result": "346 KB"
+    },
+    {
+      "name": "1502000 C Facility Investment DHA.pdf",
+      "result": "268 KB"
+    },
+    {
+      "name": "1503020 C Pest Control.pdf",
+      "result": "167 KB"
+    },
+    {
+      "name": "1503030 C Integrated Solid Waste Management.pdf",
+      "result": "116 KB"
+    },
+    {
+      "name": "1503070 C Special Events.pdf",
+      "result": "132 KB"
+    },
+    {
+      "name": "1601000 C Utility Management.pdf",
+      "result": "149 KB"
+    },
+    {
+      "name": "1602000 C Electrical.pdf",
+      "result": "116 KB"
+    },
+    {
+      "name": "1603000 C Natural Gas.pdf",
+      "result": "113 KB"
+    },
+    {
+      "name": "1604000 C Wastewater.pdf",
+      "result": "182 KB"
+    },
+    {
+      "name": "1605000 C Steam.pdf",
+      "result": "156 KB"
+    },
+    {
+      "name": "1606000 C Water.pdf",
+      "result": "159 KB"
+    },
+    {
+      "name": "1607000 C Chiller.pdf",
+      "result": "128 KB"
+    },
+    {
+      "name": "1700000 C BSVE.pdf",
+      "result": "132 KB"
+    },
+    {
+      "name": "Attachment F - Section F Deliverables.pdf",
+      "result": "223 KB"
+    },
+    {
+      "name": "J-1 Past Performance Questionnaire (Form PPQ).pdf",
+      "result": "198 KB"
+    },
+    {
+      "name": "J-2 Corporate Experience Project Data Sheet.pdf",
+      "result": "73 KB"
+    },
+    {
+      "name": "J-3 Section B Supplies or Services and Prices.pdf",
+      "result": "103 KB"
+    },
+    {
+      "name": "J-4 Pre-Award Inquiry Form.xlsx",
+      "result": "10 KB"
+    },
+    {
+      "name": "J-0200000 Management and Administration.pdf",
+      "result": "5476 KB"
+    },
+    {
+      "name": "J-0200000-02-01 SCA WAGE DETERMINATION.pdf",
+      "result": "104 KB"
+    },
+    {
+      "name": "J-0200000-02-02 DBA WAGE DETERMINATION.pdf",
+      "result": "98 KB"
+    },
+    {
+      "name": "J-0200000-02-03 CBA WAGE DETERMINATION.pdf",
+      "result": "503 KB"
+    },
+    {
+      "name": "J-0200000-07-01 SECNAV FORM 5512-1.pdf",
+      "result": "150 KB"
+    },
+    {
+      "name": "J-0200000-07-07 Contractor Incident Report System (CIRS) Form.pdf",
+      "result": "298 KB"
+    },
+    {
+      "name": "J-0200000-11 NAVFAC Maximo Contractor Interface Mapping Template.xlsx",
+      "result": "603 KB"
+    },
+    {
+      "name": "J-0200000-20 - ELIN - Clean.xlsx",
+      "result": "364 KB"
+    },
+    {
+      "name": "J-1501000 Facility Management.pdf",
+      "result": "885 KB"
+    },
+    {
+      "name": "J-1502000 Facility Investment.pdf",
+      "result": "12764 KB"
+    },
+    {
+      "name": "J-1502000-03 ASSET DATA INDEX SYSTEM DESCRIPTIONS AND ASSET DATA BY SYSTEM.xlsx",
+      "result": "1543 KB"
+    },
+    {
+      "name": "J-1502000-04 FACILITY DATA.xlsx",
+      "result": "69 KB"
+    },
+    {
+      "name": "J-1502000-07 EMERGENCY AUXILIARY GENERATOR OPERATING LOG.pdf",
+      "result": "135 KB"
+    },
+    {
+      "name": "J-1502000.1 Facility Investment - DHA.pdf",
+      "result": "4607 KB"
+    },
+    {
+      "name": "J-1502000.1-03 DHA ASSET DATA INDEX, SYSTEM DESCRIPTIONS AND ASSET DATA BY SYSTEM.xlsx",
+      "result": "429 KB"
+    },
+    {
+      "name": "J-1503020 Pest Control.pdf",
+      "result": "2830 KB"
+    },
+    {
+      "name": "J-1503020-06 ASSET DATA AND FREQUENCIES FOR SCHEDULED WORK.xlsx",
+      "result": "191 KB"
+    },
+    {
+      "name": "J-1503030 Integrated Solid Waste Management.pdf",
+      "result": "108 KB"
+    },
+    {
+      "name": "J-1503070 Special Events.pdf",
+      "result": "163 KB"
+    },
+    {
+      "name": "J-1503070-03 Special Event Project Historical Data.xlsx",
+      "result": "20 KB"
+    },
+    {
+      "name": "J-1601000 Utilities Management.pdf",
+      "result": "5470 KB"
+    },
+    {
+      "name": "J-1601000-04 SERVICE DESK GUIDE FOR UTILITY OUTAGES.pdf",
+      "result": "247 KB"
+    },
+    {
+      "name": "J-1601000-05 UTILITY INTERRUPTIONS ROAD AND PARKING LOT CLOSURE AUTHORIZATIONS REQUEST FORM.xlsx",
+      "result": "26 KB"
+    },
+    {
+      "name": "J-1601000-07 METER READING REPORT TEMPLATE.xlsx",
+      "result": "32 KB"
+    },
+    {
+      "name": "J-1601000-08 EXCAVATION-UTILITY MARKING AUTHORIZATIONS REQUEST FORM.xlsx",
+      "result": "26 KB"
+    },
+    {
+      "name": "J-1601000-11 SAMPLE ESSENTIAL EQUIPMENT LOG (EEL).pdf",
+      "result": "260 KB"
+    },
+    {
+      "name": "J-1602000 Electrical.pdf",
+      "result": "92 KB"
+    },
+    {
+      "name": "J-1602000-04 ELECTRICAL ASSET DATA.xlsx",
+      "result": "261 KB"
+    },
+    {
+      "name": "J-1603000 Natural Gas.pdf",
+      "result": "91 KB"
+    },
+    {
+      "name": "J-1603000-04 NATURAL GAS ASSET DATA.xlsx",
+      "result": "199 KB"
+    },
+    {
+      "name": "J-1604000 Wastewater.pdf",
+      "result": "1092 KB"
+    },
+    {
+      "name": "J-1604000-04 WASTEWATER SYSTEM ASSET DATA.xlsx",
+      "result": "991 KB"
+    },
+    {
+      "name": "J-1604000-07 MDE STATE DISCHARGE PERMIT.pdf",
+      "result": "887 KB"
+    },
+    {
+      "name": "J-1604000-09 SAMPLE SLUDGE ANAYLSIS REPORT AND SLUDGE GENERATOR REPORT.pdf",
+      "result": "206 KB"
+    },
+    {
+      "name": "J-1604000-10 SAMPLE OPERATING REPORTS.xlsx",
+      "result": "197 KB"
+    },
+    {
+      "name": "J-1604000-14-01 STORMWATER MANAGEMENT REPORT-ANNAPOLIS JANUARY 2017.pdf",
+      "result": "15349 KB"
+    },
+    {
+      "name": "J-1604000-14-02 STORMWATER MANAGEMENT REPORT-ANNAPOLIS JANUARY 2017.pdf",
+      "result": "14076 KB"
+    },
+    {
+      "name": "J-1604000-14-03 STORMWATER MANAGEMENT REPORT-ANNAPOLIS JANUARY 2017.pdf",
+      "result": "15035 KB"
+    },
+    {
+      "name": "J-1604000-15 PERMEABLE PAVEMENT AREAS.pdf",
+      "result": "3065 KB"
+    },
+    {
+      "name": "J-1605000 Steam.pdf",
+      "result": "130 KB"
+    },
+    {
+      "name": "J-1605000-04 STEAM ASSET DATA.xlsx",
+      "result": "238 KB"
+    },
+    {
+      "name": "J-1605000-06 SAMPLE NAVFAC BOILER AND UPV INSPECTION FORM AND INSPECTION CERTIFICATE.pdf",
+      "result": "357 KB"
+    },
+    {
+      "name": "J-1605000-07-01 SAMPLE HTHW CHEMISTRY REPORT.xlsx",
+      "result": "19 KB"
+    },
+    {
+      "name": "J-1605000-07-02 SAMPLE ROVING PATROL LOG.xlsx",
+      "result": "22 KB"
+    },
+    {
+      "name": "J-1605000-07-03 SAMPLE FUEL OIL DELIVERY REPORT.xlsx",
+      "result": "28 KB"
+    },
+    {
+      "name": "J-1605000-07-04 SAMPLE UTILITY CONSUMPTION REPORTING LOG.xlsx",
+      "result": "98 KB"
+    },
+    {
+      "name": "J-1605000-08 CALIBRATION ASSET DATA.xlsx",
+      "result": "920 KB"
+    },
+    {
+      "name": "J-1605000-09 HISTORICAL BOILER HRSG UPV TESTING AND CERTIFICATION SCHEDULE.xlsx",
+      "result": "918 KB"
+    },
+    {
+      "name": "J-1606000 Water.pdf",
+      "result": "680 KB"
+    },
+    {
+      "name": "J-1606000-03-02 WTP AND DISTRIBUTION SYSTEM DESCRIPTION 2.docx",
+      "result": "25 KB"
+    },
+    {
+      "name": "J-1606000-04 WTP AND DISTRIBUTION SYSTEM ASSET DATA.xlsx",
+      "result": "207 KB"
+    },
+    {
+      "name": "J-1606000-08 MDE SCHEDULE OF MONITORING REQUIREMENTS EXAMPLE.pdf",
+      "result": "8 KB"
+    },
+    {
+      "name": "J-1606000-09-03 APPENDIX E VALVE EXERCISE SOP.pdf",
+      "result": "139 KB"
+    },
+    {
+      "name": "J-1606000-09-04 USNA VALVE ASSET DATA.xlsx",
+      "result": "109 KB"
+    },
+    {
+      "name": "J-1606000-09-05 NORTH SEVERN VALVE ASSET DATA.xlsx",
+      "result": "959 KB"
+    },
+    {
+      "name": "J-1607000 Chiller.pdf",
+      "result": "845 KB"
+    },
+    {
+      "name": "J-1607000-04 Chiller Plant and Distribution System Asset Data.xlsx",
+      "result": "204 KB"
+    },
+    {
+      "name": "J-1607000-07 Sample Daily Log.xlsx",
+      "result": "18 KB"
+    },
+    {
+      "name": "J-1607000-08 Cooling Tower Water Testing and Treatment Asset Data.xlsx",
+      "result": "174 KB"
+    },
+    {
+      "name": "J-1700000 BSVE.pdf",
+      "result": "246 KB"
+    },
+    {
+      "name": "J-1700000-05 HISTORICAL FUEL DELIVERY QUANTITIES.xlsx",
+      "result": "204 KB"
+    },
+    {
+      "name": "J-1700000-06 DISPATCH PRIORITIES.xlsx",
+      "result": "24 KB"
+    },
+    {
+      "name": "J-1700000-08 PWD ANNAPOLIS FLEET VEHICLE ACCIDENT PROCEDURES GUIDE.pdf",
+      "result": "230 KB"
+    },
+    {
+      "name": "J-1700000-09 POD GUIDANCE.pdf",
+      "result": "140 KB"
+    }
+  ],
+  "kind": "solicitation",
+  "description": " SOLICITATION ID UPDATED \n\n &nbsp;*&nbsp;  N62470-27-R-0017&nbsp;  * \n\n Site Visit information will be posted promptly via amendment. \n\n The PPI deadline will be established promptly via amendment.&nbsp; \n\n PPIs submitted during the pre-solicitaiton window will be addressed via amendment.&nbsp; \n\n  \n",
+  "savedAt": "2026-12-02T13:25:46.416854+00:00"
+}

@@ -1,0 +1,40 @@
+{
+  "noticeId": "07c71febdf194150b0fecea5a67b41f5",
+  "solicitationNumber": "W912L527QA101",
+  "title": "Regional Training Institute (RTI) Food Catering Service",
+  "naics": "722310",
+  "type": "Solicitation",
+  "setAside": "SBA",
+  "due": "2026-12-10T16:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE ARMY > NGB > W7M0 USPFO ACTIVITY DE ARNG",
+  "contacts": [
+    {
+      "name": "Nyron Cameron",
+      "email": "nyron.h.cameron.civ@army.mil",
+      "phone": "3023267465"
+    }
+  ],
+  "files": [
+    {
+      "name": "0b21b22064be4ca29302e347eacbc43a",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "64da9786f0a94b1cbaef9e60d82363e9",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "d7e6a87395d7438ea9fca0abeb7549c1",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "2dec184bd1ec4755b1ffd977b3d9edab",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": "This update is extend solicitation closing date from December 8th to December 10th 2026 at 11:00am EDT. ",
+  "savedAt": "2026-12-02T13:25:46.416854+00:00"
+}

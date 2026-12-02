@@ -1,0 +1,40 @@
+{
+  "noticeId": "b73d54ba00a34ef19048f38005cdd80f",
+  "solicitationNumber": "W15QKN27QA017",
+  "title": "NY051 - Oswego - Grounds Maintenance Services",
+  "naics": "561730",
+  "type": "Solicitation",
+  "setAside": "SBA",
+  "due": "2027-01-13T15:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE ARMY > AMC > ACC > ACC-CTRS > ACC-NJ > W6QK ACC-PICA",
+  "contacts": [
+    {
+      "name": "Ryan Nicklous",
+      "email": "ryan.p.nicklous.civ@army.mil",
+      "phone": "5206875618"
+    }
+  ],
+  "files": [
+    {
+      "name": "fa30722de0634840be4894bed8dae9c5",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "68ce1f2444704764a4a7002a7f735df0",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "f6fc4f562a0d4f0aac77c051d54d1c02",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "25f1022e59c3405c8cd8186d383f57b4",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": "The Army Contracting Command - Rock Island at Fort Dix (ACC-RI-DIX) on behalf of the 99th Readiness Division DPW has a requirement to procure new Grounds Maintenance Services. The scope of this requirement is to maintain healthy grass, trees, shrubs, and plants and present a clean, neat, and professional appearance in accordance with the Performance Work Statement at NY051 Fort Ontario USARC located at 60 East Ninth Street, Oswego, NY 13126-1265. ",
+  "savedAt": "2026-12-02T13:25:46.416854+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "noticeId": "1c7ec536ed5947da8e0f57d2aa7b0fd8",
+  "solicitationNumber": "FA660627Q0004",
+  "title": "SERVICE GENIE HIGH REACH",
+  "naics": "811310",
+  "type": "Combined Synopsis/Solicitation",
+  "setAside": "SBA",
+  "due": "2026-12-15T21:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE AIR FORCE > AIR FORCE RESERVE COMMAND > FA6606  439 CONF PK",
+  "contacts": [
+    {
+      "name": "Leila Garcia",
+      "email": "leila.garcia.1@us.af.mil",
+      "phone": "4135572550"
+    },
+    {
+      "name": "Robert Stacy",
+      "email": "robert.stacy.2@us.af.mil",
+      "phone": "4135572134"
+    }
+  ],
+  "files": [
+    {
+      "name": "ff08f038b8904eebb4673b5641d9e1b0",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "e960b0b603e14c0aab8db4517d19c9e6",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "3572beb588184ba0b7f479682c1950b4",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "9dee9c5d9269425990aafb33afdc4c22",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": "The Service Provider (SP) shall provide all labor, equipment, tools, materials, vehicles, supervision, and other incidental items and services necessary to perform preventative maintenance, scheduled inspections, and unscheduled repair of mobile lift equipment and material handling tow tractors assigned to the 439th Maintenance Squadron (439 MXS) at Westover Air Reserve Base (ARB), Massachusetts. The SP shall ensure continuous functional and safe operation of the equipment in support of C-5M Super Galaxy aircraft maintenance operations. Technicians performing work shall be manufacturer-trained or hold equivalent industry certification (ANSI/SAIA A92 series, IPAF, or equivalent) with demonstrated experience on Genie, JLG, and Toyota material handling equipment. All work shall comply with applicable Federal, State, and base safety regulations, OSHA 29 CFR 1910.67, ANSI/SAIA A92.20 and A92.22, and the applicable manufacturer service manuals. The SP shall furnish a Preventative Maintenance (PM) schedule within ten (10) calendar days after contract award for approval by the Maintenance Flight. The schedule shall cover all major maintenance checks recommended by the Operator/Service manuals for the following assets (current and on-order): Genie GS-1930, Serial #116496; Genie GS-1930, Serial #116526; Genie S-80, Serial #S80043918; JLG, Serial #0300194176; JLG, Serial #0300348333; JLG, Serial #0300347092; Two (2) additional JLG aerial work platforms (on order; models to be confirmed upon delivery); Two (2) Toyota 8TB50 material handling tow tractors (on order) Total covered assets: ten (10). The SP is responsible for quarterly inspections, annual inspections (to include biennial hydrostatic/structural inspections where required by manufacturer or ANSI standards), unscheduled repairs, and associated parts. Upon request, the SP shall provide qualified technicians on-site at Westover ARB within twenty-four (24) hours of notification from the Maintenance Flight.  ",
+  "savedAt": "2026-12-02T13:25:46.416854+00:00"
+}

@@ -1401,3 +1401,62 @@
 | 2026-12-09 | N6833527Q1037 | Crane Hoist and Conductor Bar Upgrade | Joint Base MDL, NJ | SBA | 19 |
 | 2026-12-14 | W519TC27T3011 | Blanket Purchase Agreement (BPA) for CNC Machine Repair, Parts, Progra | KY | SBA | 6 |
 | 2026-12-09 | 36C25027Q0018 | S209--EMS- CBOC LINEN CONTRACT |  | Unrestricted | 1 |
+
+## 2026-12-02
+
+| Due | Notice | Title | Place | Set-aside | Files |
+|---|---|---|---|---|---|
+| 2026-12-10 | RFQHT001426QE048 | Hospital Communications Support | Bethesda, MD | SBA | 11 |
+| 2026-12-16 | 12443927Q0028 | Alice Lake Timber Sale Preparation, Chippewa NF | Deer River, MN | SBA | 11 |
+| 2026-12-16 | 12443927Q0023 | West Banks Timber Sale Preparation - Chippewa NF | Deer River, MN | SBA | 10 |
+| 2027-01-04 | 140PP027R0029 | Minute Man National Historical Park - Update Hartw | Lincoln, MA | SBA | 4 |
+| 2026-12-14 | 36C26127Q0101 | Z1DA--FY27 NRM - Replace B98 and B88 Boiler and Sump Pumps |  | Unrestricted | 9 |
+| 2026-12-14 | 36C26127Q0101 | Z1DA--FY27 NRM - Replace B98 and B88 Boiler and Sump Pumps |  | Unrestricted | 9 |
+| 2026-12-30 | EQPXCAA-27-0001 | Construction Services for Richford LPOE, Vermont | Richford, VT | NONE | 16 |
+| 2027-01-08 | N6945027R0004 | RFP - P1050 MAINTENANCE HANGAR AT NAS JRB FORT WORTH, TEXAS |  | Unrestricted | 4 |
+| 2026-12-14 | 12445527Q0008 | Whiteface Campground Well Replacement | Makinen, MN | SBA | 5 |
+| 2027-01-07 | 6982AF27B000009 | CO BR UCPO Blue Mesa Road(1) Blue Mesa Road | Gunnison, CO | SBA | 8 |
+| 2026-12-09 | 6982AF27B000011 | ND OMAD 2025(1) Minuteman Missile Access Road | Minot, ND | SBA | 10 |
+| 2026-12-09 | 6982AF27B000010 | CO OMAD 300(71) Minuteman Missile Access | Cheyenne, WY | SBA | 9 |
+| 2026-12-11 | W912PM27BA003 | Jacksonville Harbor Maintenance Dredging |  | Unrestricted | 4 |
+| 2026-12-09 | 140FF027R0003 | Y--FWS - Pixley NWR Water Recirculation Design-Build |  | SBA | 9 |
+| 2026-12-14 | W911KB27RA002 | 2027-2029 Maintenance Dredging, Anchorage Harbor, Alaska | Anchorage, AK | Unrestricted | 4 |
+| 2027-01-06 | W912WJ27BA005 | East Bulkhead Replacement, East Boat Basin, Sandwich, MA. |  | SBA | 4 |
+| 2026-12-23 | SP470327Q0006 | DSCR Building 70 Roof Replacement | Richmond, VA | SBA | 5 |
+| 2026-12-11 | 15BBNF27R10900002  | FMC Lexington - Remove and Replace Treadway Roof | Lexington, KY | SBA | 9 |
+| 2026-12-18 | 140PP027B0002 | Z--SACN Replace Fire Alarms and Intrusions Systems |  | SBA | 16 |
+| 2026-12-11 | 127EAX27Q0015 | Electrical Upgrades to the GCAFB Tanker Base Fire Cache | Hurley, NM | SBA | 5 |
+| 2026-12-10 | 15BBNF27Q50100001 | Install Generator- FCI Bastrop | Bastrop, TX | SBA | 9 |
+| 2026-12-10 | 124PSA27Q0024 | Chiller Variable Frequency Drive Upgrade - Madison WI | Madison, WI | SBA | 4 |
+| 2027-01-06 | 140A1627Q0117 | Mescalero Agency Commercial Fan Installation |  | Unrestricted | 4 |
+| 2027-01-06 | 140A1627Q0116 | Mescalero Agency Mini-Split Installation |  | Unrestricted | 4 |
+| 2026-12-11 | 1305M327Q0064 | Interior Painting Natl Weather Service Mobile,AL |  | SBA | 3 |
+| 2027-01-04 | 127EAW27Q0004 | Forest Service - Forest-Wide Building Decommissioning | CA | SBA | 7 |
+| 2027-01-01 | SP470327Q0004 | Door Repair IDPO; Defense Supply Center Richmond(DSCR) | Richmond, VA | SBA | 4 |
+| 2026-12-18 | 36C25227Q0067 | Z2PZ--Fence and Gate Repair FY27 |  | Unrestricted | 3 |
+| 2026-12-16 | SPE4A627U0401 | 53--BOLT,SHEAR |  | SBA | 1 |
+| 2026-12-16 | N0010427QAA19 | EYE BOLT |  | SBA | 1 |
+| 2026-12-14 | N0025327Q7008 | Alkaline Battery Inserts (ABI) | Keyport, WA | NONE | 4 |
+| 2026-12-11 | SPE7L727Q0354 | 61--BATTERY ASSEMBLY |  | SBA | 1 |
+| 2027-01-08 | W912ER27RA010 | Space Campus Synopsis - Qatar Development of Al Udeid |  | Unrestricted | 4 |
+| 2027-01-19 | N0017427R3101 | ENGINEERING - TESTING - ANALYSES - AND - SPECIALIZED - SERVICES |  | SBA | 4 |
+| 2026-12-21 | 1240LQ27R0001 | Bridge & Structures, Dam Design and Investigation Studies AE | Milwaukee, WI | SBA | 2 |
+| 2026-12-15 | N0042127R1008 | NAWCAD WOLF ASI TPMS | MD | SBA | 23 |
+| 2026-12-17 | 36C25227Q0080 | H399--Elevator Inspection Service FHCC VAMC in North Chicago IL Base 4 |  | Unrestricted | 1 |
+| 2027-01-12 | N6175027R0011 | Aviation In Service |  | Unrestricted | 4 |
+| 2027-01-11 | 75D30127Q79334 | Advances in Contemporary Mining Safety and Health Challenges for Criti | Reno, NV | NONE | 4 |
+| 2026-12-09 | 1240BE27Q0013 | Morgantown Office Insect Taxonomic Support | WV | NONE | 3 |
+| 2027-02-02 | N6247027R0017 | Base Operations Support Services For NSA Annapolis and US Naval Academ | Annapolis, MD | SBA | 85 |
+| 2027-12-07 | FA282327R0006 | Evolv Metal Detectors | Eglin AFB, FL | SBA | 3 |
+| 2026-12-11 | N0017327Q5206 | Landscaping NAS Key West | Key West, FL | SBA | 2 |
+| 2027-01-13 | W15QKN27QA017 | NY051 - Oswego - Grounds Maintenance Services |  | SBA | 4 |
+| 2027-01-07 | FA820127Q0005 | Integrated Solid Waste Management for Hill AFB | Hill Air Force Base, UT | NONE | 13 |
+| 2026-12-11 | N0060427Q4008 | TOTAL SAILOR FIT TO FIGHT (TSFTF) WORKSHOPS RESILIENCE KEYNOTE SPEAKER | JBPHH, HI | SBA | 5 |
+| 2026-12-28 | W5168W27RA013 | Fort Hunter Liggett Full Food Service (FFS) | Jolon, CA | SBA | 28 |
+| 2026-12-10 | W912L527QA101 | Regional Training Institute (RTI) Food Catering Service |  | SBA | 4 |
+| 2026-12-22 | 124PSA27Q0045 | 124PSA27Q0045 – Combination Synopsis Solicitation for Biannual Autocla | Ames, IA | SBA | 6 |
+| 2026-12-09 | HT941027QE007 | Hemodialysis and Reverse Osmosis (RO) System Maintenance Services at T | Tripler Army Medical Center, HI | NONE | 4 |
+| 2026-12-16 | 70ZU0227Q49003B00 | Open, Inspect; Switching Unit, Electronic Command Signal |  | SBA | 2 |
+| 2026-12-15 | FA462527Q1006 | Blasting Booth for Whiteman AFB | Whiteman Air Force Base, MO | NONE | 4 |
+| 2026-12-15 | FA660627Q0004 | SERVICE GENIE HIGH REACH |  | SBA | 4 |
+| 2026-12-11 | 36C25627Q0130 | Floor mat services for Biloxi, MS and Mobile, AL Outpatient Clinic | Biloxi, MS | SBA | 8 |

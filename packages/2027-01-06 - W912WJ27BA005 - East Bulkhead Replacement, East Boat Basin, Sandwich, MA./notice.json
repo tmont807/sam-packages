@@ -1,0 +1,40 @@
+{
+  "noticeId": "f180a7ef38da4047a43f636e42c79fbb",
+  "solicitationNumber": "W912WJ27BA005",
+  "title": "East Bulkhead Replacement, East Boat Basin, Sandwich, MA.",
+  "naics": "237990",
+  "type": "Solicitation",
+  "setAside": "SBA",
+  "due": "2027-01-06T18:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE ARMY > USACE > NAD > W2SD ENDIST NEW ENGLAND",
+  "contacts": [
+    {
+      "name": "Brian Mannion",
+      "email": "Brian.T.Mannion@usace.army.mil",
+      "phone": "9783188478"
+    }
+  ],
+  "files": [
+    {
+      "name": "bcdf53e20b44460281e66e90cc69f15d",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "f1c67d3ac6974364a7ec61832b8c6bbe",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "505ad1ee5d644654a04c8169718b7e93",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "0b2db0b18d434dfa941805f7f5fcef00",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": "East Bulkhead Replacement, East Boat Basin, Sandwich, MA. ",
+  "savedAt": "2026-12-02T13:25:46.416854+00:00"
+}

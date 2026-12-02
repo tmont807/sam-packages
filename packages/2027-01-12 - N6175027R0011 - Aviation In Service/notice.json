@@ -1,0 +1,40 @@
+{
+  "noticeId": "e995a0a07c1a48f0b57f25ef3a508850",
+  "solicitationNumber": "N6175027R0011",
+  "title": "Aviation In Service",
+  "naics": "541512",
+  "type": "Solicitation",
+  "setAside": "Unrestricted",
+  "due": "2027-01-12T22:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE NAVY > SPAWAR > SPAWAR HQ > NAVAL INFORMATION WARFARE SYSTEMS",
+  "contacts": [
+    {
+      "name": "Marcus Overbay",
+      "email": "marcus.s.overbay2.civ@us.navy.mil",
+      "phone": "4073818606"
+    }
+  ],
+  "files": [
+    {
+      "name": "ad0a352b40994fbfb820b63227575f3a",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "8adc682385584e8da89366d47c4c3257",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "87162a3ed43c4d8a9a1719ddc4f0303a",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "b6ffa50f76724524a08e03abee8a70fc",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": "This Fair Opportunity Proposal Request (FOPR) is for Capability Modernization, Deployment and Support Multiple Awardees only.  The FOPR and attachments are provided. ",
+  "savedAt": "2026-12-02T13:25:46.416854+00:00"
+}

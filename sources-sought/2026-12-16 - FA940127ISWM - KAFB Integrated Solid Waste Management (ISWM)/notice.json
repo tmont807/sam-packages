@@ -1,0 +1,33 @@
+{
+  "noticeId": "d9bed08d46a14a5aa33f2639845952cb",
+  "solicitationNumber": "FA940127ISWM",
+  "title": "KAFB Integrated Solid Waste Management (ISWM)",
+  "naics": "562111",
+  "type": "Sources Sought",
+  "setAside": "SBA",
+  "due": "2026-12-16T20:00:00+00:00",
+  "state": "NM",
+  "city": "Kirtland AFB",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE AIR FORCE > AIR FORCE GLOBAL STRIKE COMMAND > FA9401  377 MSG PK",
+  "contacts": [
+    {
+      "name": "Monique Mclaughlin",
+      "email": "monique.mclaughlin.2@us.af.mil",
+      "phone": "5058531769"
+    },
+    {
+      "name": "2d Lt Jakobi McGowan",
+      "email": "jakobi.mcgowan.2@us.af.mil",
+      "phone": "5058537109"
+    }
+  ],
+  "files": [
+    {
+      "name": "ISWM_draft_PWS_wEPA_20261111.docx",
+      "result": "43 KB"
+    }
+  ],
+  "kind": "sources_sought",
+  "description": " Please see the attached PWS. \n",
+  "savedAt": "2026-12-02T13:25:46.416854+00:00"
+}

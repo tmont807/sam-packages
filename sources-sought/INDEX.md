@@ -526,3 +526,40 @@
 | 2026-12-21 | 36C26027Q0142 | J065--GE Healthcare Imaging Systems Service | Boise, ID | Unrestricted | 3 |
 | 2026-12-15 | N4008527R0058 | Crane Maintenance | Camp Lejeune, NC | Unrestricted | 1 |
 | 2026-12-07 | N6883627KBMAINT | SUBASE KINGS BAY GALLEY EQUIPMENT MAINTENANCE | Kings Bay, GA | SBA | 1 |
+
+## 2026-12-02
+
+| Due | Notice | Title | Place | Set-aside | Files |
+|---|---|---|---|---|---|
+| 2026-12-10 | W912HY27X1CZK | Project Partnering Facilitation and Program Implementation Support | Galveston, TX | NONE | 1 |
+| 2026-12-15 | W912EE27S0003 | Tree Planting and Herbicide Blanket Purchase Agreement | Vicksburg, MS | SBA | 4 |
+| 2026-12-17 | W912DW27RA021 | Repair Fire Suppression System, HVAC and Lighting in Hangars 1 & 2 | Joint Base Lewis McChord, WA | Unrestricted | 1 |
+| 2026-12-16 | N6339427R0TBD-MACC | Indefinite Delivery Indefinite Quantity (IDIQ) Multiple Award Construc |  | SBA | 4 |
+| 2026-12-15 | W9123627B1CWM | Building 60 Roof Replacement, Defense Supply Center Richmond, Virginia | Richmond, VA | SBA | 0 |
+| 2026-12-07 | N68335-27-RFI-1062 | Modular Pressure Controller Calibrator Equipment |  | Unrestricted | 0 |
+| 2026-12-07 | N68335-27-RFI-1029 | MOLBLOC Calibration System |  | Unrestricted | 0 |
+| 2026-12-10 | 70FA6027I00000001 | Request for Information (RFI) for the National Flood Insurance Program | Washington, DC | Unrestricted | 3 |
+| 2026-12-08 | 36C24527Q0092 | W065--SPS STERILIZATION TRAILER LEASE RENTAL |  | Unrestricted | 2 |
+| 2026-12-15 | FA800326SS005 | Dental Operational Readiness Initiatives and Executive Summit (DORIES) | Orlando, FL | Unrestricted | 1 |
+| 2026-12-07 | 140D0427R0076 | C--Architect & Engineer Services for Modernization of Nuclear Weapons  |  | Unrestricted | 1 |
+| 2026-12-18 | N6339427R0TBD-CSOSS | CSOSS CSTOM |  | Unrestricted | 4 |
+| 2026-12-10 | N64498-26-RFPREQ-PD-42-0081 | PD-42-0081; Fincantieri Diesel Engine Lifestyle Management | Philadelphia, PA | NONE | 2 |
+| 2026-12-14 | 36C10B27Q0154 | DA01--PACT ACT-Veteran Readiness and Employment (VR&E) Product Sustain |  | Unrestricted | 2 |
+| 2026-12-15 | TRANSCOM27D001 | Global Bulk Fuel Management & Delivery (GBFMD) | Scott AFB, IL | Unrestricted | 2 |
+| 2026-12-14 | 68HE0927R0003 | B--Sources Sought Notice - Response, Assessment and Evaluation Service |  | Unrestricted | 1 |
+| 2026-12-09 | N39430-26-RFPREQ-EXWC-SH2-0022 | Global Sustainment Contract (GSC) Indefinite Delivery Indefinite Quant | Port Hueneme CBC Base, CA | NONE | 3 |
+| 2026-12-19 | GSA47840 | Hale Boggs Fire Alarm Replacement - New Orleans | New Orleans, LA | SBA | 0 |
+| 2026-12-18 | N4008527R0060 | Grounds Maintenance at the Naval Support Activity Crane, Indiana and G | Crane, IN | Unrestricted | 0 |
+| 2026-12-07 | PANAPG27P0000058109 | Sanitary Drain Cleaning & Grease Trap Services | Tobyhanna, PA | NONE | 1 |
+| 2026-12-11 | FA330027SSPCTT | Pre-Command Team Training Sources Sought | Montgomery, AL | SBA | 2 |
+| 2026-12-16 | FA940127ISWM | KAFB Integrated Solid Waste Management (ISWM) | Kirtland AFB, NM | SBA | 1 |
+| 2026-12-15 | 697DCK-27-R-00069 | Middleton, AK LTM_RI_RA | AK | SBA | 0 |
+| 2026-12-07 | 36C24227Q0169 | S222--Mold Remediation for Paper Records | Brooklyn | Unrestricted | 2 |
+| 2026-12-11 | FA8523-27-RFI-FISTB1 | RFI - AN ALE-50 B-1B FIST Repair | Warner Robins, GA | Unrestricted | 1 |
+| 2026-12-11 | FA8523-27-RFI-FISTF16 | RFI - AN ALE-50 F-16 FIST Repair | Warner Robins, GA | Unrestricted | 1 |
+| 2026-12-08 | 124PSA27Q0046 | 124PSA27Q0046 - Sources Sought for Quarterly Annual Preventative Maint | Manhattan, KS | SBA | 0 |
+| 2026-12-08 | 36C25026Q1037 | J065--Alaris Support & Maintenance | Fairlane | Unrestricted | 1 |
+| 2026-12-08 | 36C25026Q1037 | J065--Alaris Support & Maintenance | Fairlane | Unrestricted | 1 |
+| 2026-12-12 | SSN-KSU-00057 | Pipette Calibration Services | Kayenta, AZ | Unrestricted | 1 |
+| 2026-12-11 | 36C25027Q0135 | J065--Carefusion Pyxis - New Requirement | Cleveland, OH | Unrestricted | 2 |
+| 2026-12-15 | RFI-FA8539-APX-119 | Repairs to APX-119 Identification of Friend or Foe (IFF) Systems | Aberdeen Proving Ground, MD | NONE | 1 |

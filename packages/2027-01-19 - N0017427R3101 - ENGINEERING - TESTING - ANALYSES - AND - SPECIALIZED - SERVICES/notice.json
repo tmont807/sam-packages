@@ -1,0 +1,40 @@
+{
+  "noticeId": "b7f1e29b654743e0addb27dc53e4dc45",
+  "solicitationNumber": "N0017427R3101",
+  "title": "ENGINEERING - TESTING - ANALYSES - AND - SPECIALIZED - SERVICES",
+  "naics": "541330",
+  "type": "Solicitation",
+  "setAside": "SBA",
+  "due": "2027-01-19T20:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE NAVY > NAVSEA > NAVSEA WARFARE CENTER > NSWC INDIAN HEAD DIVISION",
+  "contacts": [
+    {
+      "name": "Katy Gates",
+      "email": "katy.m.gates.civ@us.navy.mil",
+      "phone": "3017517628"
+    }
+  ],
+  "files": [
+    {
+      "name": "8ff660c47a72446eb36020a8ec43029a",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "b8e115a47b3c406a996a424c47164f8e",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "fb874f5fed77467a85a4e8a31a40b9e1",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "ff737ef4f9cf45659cc90b49becf78c3",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": "ETASS - The Naval Surface Warfare Center Indian Head Division, NSWC IHD, has a requirement for Engineering, Testing, Analyses, and Specialized Services, ETASS, for various programs and projects aligned to NSWC IHDs sponsors and associated mission sets as a SeaPort-NxG MAC task order.  **This opportunity is for SEAPORT-NxG MAC HOLDERS ONLY and is a TOTAL SMALL BUSINESS SET ASIDE.  No other offers will be considered.  SeaPort-NxG MAC holders will need to register for PIEE accounts in order to receive solicitations and submit proposals/offers** ",
+  "savedAt": "2026-12-02T13:25:46.416854+00:00"
+}

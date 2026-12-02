@@ -1,5 +1,5 @@
 {
-  "noticeId": "82ceccd3bbb344da94755befee87bafc",
+  "noticeId": "6b43c6bbb5374b34b555a0392642a72d",
   "solicitationNumber": "140PP027B0002",
   "title": "Z--SACN Replace Fire Alarms and Intrusions Systems",
   "naics": "238210",
@@ -17,6 +17,18 @@
     }
   ],
   "files": [
+    {
+      "name": "Sol_140PP027B0002_Amd_0003.pdf",
+      "result": "206 KB"
+    },
+    {
+      "name": "B09_Solicitation_Amendment_3_attach_2_Questions_and_Answers_0003.pdf",
+      "result": "139 KB"
+    },
+    {
+      "name": "B09_Solicitation_Amendment_3_attach_1_SOW_Addendum_1_2026_11_06_0003.pdf",
+      "result": "455 KB"
+    },
     {
       "name": "Sol_140PP027B0002_Amd_0002.pdf",
       "result": "201 KB"
@@ -72,5 +84,5 @@
   ],
   "kind": "solicitation",
   "description": "This is a inviation for bid, for construction services to replace Fire Alarms and Intrusion Systems at SACN.",
-  "savedAt": "2026-11-25T12:19:30.411766+00:00"
+  "savedAt": "2026-12-02T13:25:46.416854+00:00"
 }
