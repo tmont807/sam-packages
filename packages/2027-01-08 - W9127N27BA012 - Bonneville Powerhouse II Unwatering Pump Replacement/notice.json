@@ -1,0 +1,45 @@
+{
+  "noticeId": "8ee5e16d20e348f2a6771360a18b537c",
+  "solicitationNumber": "W9127N27BA012",
+  "title": "Bonneville Powerhouse II Unwatering Pump Replacement",
+  "naics": "237990",
+  "type": "Solicitation",
+  "setAside": "SBA",
+  "due": "2027-01-08T22:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE ARMY > USACE > NWD > W071 ENDIST PORTLAND",
+  "contacts": [
+    {
+      "name": "Aragon Liebzeit",
+      "email": "ARAGON.N.LIEBZEIT@USACE.ARMY.MIL",
+      "phone": "5038084610"
+    },
+    {
+      "name": "Nicole Adams",
+      "email": "Nicole.A.Adams@usace.army.mil",
+      "phone": "5038084614"
+    }
+  ],
+  "files": [
+    {
+      "name": "9eabcad68b1f4bb38620b133a39ecb00",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "144b165568624eb18d525c13e75cbd8c",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "c6b7a1ca36bb46fda8634c2b00abf979",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "d8da57c1291c47f6a37daaf00421c1b3",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": "12/02/2026:  Amendment 1 and the Site Visit Attendance Sheet are attached.   ",
+  "savedAt": "2026-12-03T13:32:17.836729+00:00"
+}

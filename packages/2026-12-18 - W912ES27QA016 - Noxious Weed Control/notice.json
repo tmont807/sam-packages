@@ -1,0 +1,40 @@
+{
+  "noticeId": "782769deffa64aa6bad5bcf6cd18db59",
+  "solicitationNumber": "W912ES27QA016",
+  "title": "Noxious Weed Control",
+  "naics": "561730",
+  "type": "Solicitation",
+  "setAside": "SBA",
+  "due": "2026-12-18T13:00:00+00:00",
+  "state": "",
+  "city": "",
+  "agency": "DEPT OF DEFENSE > DEPT OF THE ARMY > USACE > MVD > W07V ENDIST ST PAUL",
+  "contacts": [
+    {
+      "name": "Karl Just",
+      "email": "karl.p.just@usace.army.mil",
+      "phone": "6512905768"
+    }
+  ],
+  "files": [
+    {
+      "name": "4169e15a14564bbc9030d1465eb9d4d4",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "8cfd81044b1a44cb80fa1eb9c7864839",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "a0badf913c92499a8aa07c548fcefe94",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "c41ef1c860fc4d60b816411b39c87173",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": "Weed Spraying. See solicitation document for details. ",
+  "savedAt": "2026-12-03T13:32:17.836729+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "noticeId": "84449ea7b50c4d9e9c76b484c158aee1",
+  "solicitationNumber": "1305M327Q066",
+  "title": "Janitorial Services for the North Platte, NE Weather Forecast Office",
+  "naics": "561720",
+  "type": "Combined Synopsis/Solicitation",
+  "setAside": "SBA",
+  "due": "2026-12-17T21:00:00+00:00",
+  "state": "NE",
+  "city": "North Platte",
+  "agency": "COMMERCE, DEPARTMENT OF > NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION > DEPT OF COMMERCE NOAA",
+  "contacts": [
+    {
+      "name": "Lauren Lopez",
+      "email": "lauren.e.lopez@noaa.gov",
+      "phone": ""
+    },
+    {
+      "name": "Hannah Hartman",
+      "email": "hannah.hartman@noaa.gov",
+      "phone": ""
+    }
+  ],
+  "files": [
+    {
+      "name": "Sol_1305M327Q0066.pdf",
+      "result": "367 KB"
+    },
+    {
+      "name": "Att 1 - SOW_North Platte Janitorial_Final.pdf",
+      "result": "190 KB"
+    },
+    {
+      "name": "Att 2 - WD 2015-5357 Rev. 30 9-10-26.pdf",
+      "result": "338 KB"
+    },
+    {
+      "name": "Question Submission Form - Questions Due 12 10 26",
+      "result": "failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "name": "Quotation Submission Form - Quotes Due 12 17 26",
+      "result": "failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "kind": "solicitation",
+  "description": " This solicitation is for commercial Janitorial Services at the National Weather Service (NWS) Weather Forecast Office (WFO) in North Platte, Nebraska, in accordance with the attached Statement of Work and solicitation provisions. \n\n  \n\n  Questions and quotes received via email will not be answered or considered for award. &nbsp;&nbsp;Questions and Quotes must be submitted using the respective google forms linked on page 25 of the solicitation and in the links section of the sam.gov posting.&nbsp; \n",
+  "savedAt": "2026-12-03T13:32:17.836729+00:00"
+}

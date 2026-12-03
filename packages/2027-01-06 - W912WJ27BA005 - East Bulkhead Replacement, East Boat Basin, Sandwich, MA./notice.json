@@ -1,5 +1,5 @@
 {
-  "noticeId": "f180a7ef38da4047a43f636e42c79fbb",
+  "noticeId": "80c49f25c0c54127b34343e61828435c",
   "solicitationNumber": "W912WJ27BA005",
   "title": "East Bulkhead Replacement, East Boat Basin, Sandwich, MA.",
   "naics": "237990",
@@ -17,6 +17,18 @@
     }
   ],
   "files": [
+    {
+      "name": "W912WJ27BA005.pdf",
+      "result": "15760 KB"
+    },
+    {
+      "name": "Drawings.pdf",
+      "result": "skipped (too large: 124 MB)"
+    },
+    {
+      "name": "Specifications.pdf",
+      "result": "10633 KB"
+    },
     {
       "name": "bcdf53e20b44460281e66e90cc69f15d",
       "result": "failed: HTTP Error 400: Bad Request"
@@ -36,5 +48,5 @@
   ],
   "kind": "solicitation",
   "description": "East Bulkhead Replacement, East Boat Basin, Sandwich, MA. ",
-  "savedAt": "2026-12-02T13:25:46.416854+00:00"
+  "savedAt": "2026-12-03T13:32:17.836729+00:00"
 }

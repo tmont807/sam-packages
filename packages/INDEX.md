@@ -1460,3 +1460,56 @@
 | 2026-12-15 | FA462527Q1006 | Blasting Booth for Whiteman AFB | Whiteman Air Force Base, MO | NONE | 4 |
 | 2026-12-15 | FA660627Q0004 | SERVICE GENIE HIGH REACH |  | SBA | 4 |
 | 2026-12-11 | 36C25627Q0130 | Floor mat services for Biloxi, MS and Mobile, AL Outpatient Clinic | Biloxi, MS | SBA | 8 |
+
+## 2026-12-03
+
+| Due | Notice | Title | Place | Set-aside | Files |
+|---|---|---|---|---|---|
+| 2027-01-05 | 36C24827R0016 | Y1DA--PROJECT 675-CSI-134, Bid-Build (BB) Construct LINAC Room & Suppo |  | Unrestricted | 10 |
+| 2027-01-19 | W50SLF27RA001 | Construct Egress JBPHH HI |  | SBA | 4 |
+| 2026-12-10 | W912QR27BA004 | Renovate Building 1203-DOAS AHU and Fire Suppression Water System, Mar |  | SBA | 5 |
+| 2026-12-15 | 47PD5127Q9970 | Byron White Courthouse Rug Replacement | Denver, CO | SBA | 9 |
+| 2026-12-29 | 36C25527R0012 | 657-26-102JC FCA Replace Various Roofs on BLDG 1, JC FY27 NRM VISN BAS |  | Unrestricted | 8 |
+| 2026-12-10 | W50S8R27BA002 | B422 BREAKROOM, B300 BDOC | Mansfield, OH | SBA | 37 |
+| 2026-12-10 | W9127826SC001 | Program Solicitation W9127826SC001 Deployment Center Flight Line Dine  |  | Unrestricted | 4 |
+| 2026-12-16 | 60100PR270000028 | Repair Salt Shed | New London, CT | NONE | 4 |
+| 2026-12-14 | 36C26127Q0101 | Z1DA--FY27 NRM - Replace B98 and B88 Boiler and Sump Pumps |  | Unrestricted | 9 |
+| 2027-01-05 | N40085279002 | P1567U Shoreline Stabilization, French Creek | NC | SBA | 3 |
+| 2027-01-05 | W912HP27RA014 | DLA DDCN Grounds and Pavement Maintenance Building 154 Cherrypoint, NC |  | SBA | 4 |
+| 2026-12-17 | 1240LT27Q0004 | GAOA Brainard Lake Recreation Area Deferred Maintenance | Ward, CO | SBA | 8 |
+| 2027-01-07 | 6982AF27B000009 | CO BR UCPO Blue Mesa Road(1) Blue Mesa Road | Gunnison, CO | SBA | 9 |
+| 2027-01-08 | W9127N27BA012 | Bonneville Powerhouse II Unwatering Pump Replacement |  | SBA | 4 |
+| 2027-01-06 | W912WJ27BA005 | East Bulkhead Replacement, East Boat Basin, Sandwich, MA. |  | SBA | 7 |
+| 2026-12-16 | W9127N27BA005 | W9127N27BA005 Foster Spillway Gate Nut Replacements and Re-Tensioning |  | SBA | 4 |
+| 2026-12-18 | W912DW27RA020 | CHJ 480V _ SQ1_SQ3_ DSQ1_DSQ2_Rep |  | SBA | 4 |
+| 2026-12-11 | 1240LT27Q0015 | GAOA BRF Roofing Project Bitterroot National Forest | Missoula, MT | SBA | 9 |
+| 2026-12-23 | SP470327Q0006 | DSCR Building 70 Roof Replacement | Richmond, VA | SBA | 5 |
+| 2026-12-10 | SP470127Q0016 | DLA Building 26 Eaton UPS Wallace Room | Philadelphia, PA | NONE | 4 |
+| 2026-12-10 | 124PSA27Q0024 | Chiller Variable Frequency Drive Upgrade - Madison WI | Madison, WI | SBA | 4 |
+| 2026-12-10 | 36C24627Q0088 | J048--Clinical Lab Bypass Loop System Install |  | Unrestricted | 3 |
+| 2026-12-14 | 70ZL14Q0000006 | REMOVE AND REPLACE 13 PROPANE REGULATORS, USCG STA FIRE ISLAND HOUSING | Babylon, NY | SBA | 8 |
+| 2027-01-06 | 75H70127R00002 | Zuni Comprehensive Community Health Center (ZCCHC) Cooling Tower Repai | Zuni, NM | SBA | 7 |
+| 2026-12-11 | SPE4A627T213B | 53--NUT,SELF-LOCKING,EXTEN |  | SBA | 1 |
+| 2026-12-11 | SPE4A727T5436 | 53--BOLT,COUPLING,SUBAS |  | SBA | 1 |
+| 2026-12-17 | SPE7LX27U1654 | 53--CLAMP,LOOP |  | Unrestricted | 1 |
+| 2026-12-17 | N0010427QFA31 | SCREW,CAP,SOCKET HE | Kittery, ME | Unrestricted | 1 |
+| 2026-12-15 | SPMYM327Q7006 | Cap Screws | Kittery, ME | SBA | 4 |
+| 2026-12-11 | SPE4A527T4184 | 66--INDICATOR PRESSURE |  | Unrestricted | 1 |
+| 2026-12-10 | 36C26227Q0162 | 6140--Ventilator Rechargeable Li-Ion Batteries | Loma Linda, CA | NONE | 1 |
+| 2026-12-11 | SPE7L727Q0357 | 61--COVER,BATTERY BOX |  | SBA | 1 |
+| 2027-01-05 | N0010427QK011 | N0010427QK011 FW14 Dry Storage Battery |  | NONE | 3 |
+| 2026-12-28 | 1202SC27Q2700 | Request for Quote Tier 3 Freight Services - Incident Support |  | SBA | 7 |
+| 2026-12-18 | FA487727QA022 | Davis-Monthan 2027 Airshow Parking & Traffic Planning Survey | Tucson, AZ | SBA | 3 |
+| 2027-01-04 | 693C73-27-R-000006 | 2027 Construction Inspection Services Multiple Award Task Order Contra |  | Unrestricted | 4 |
+| 2027-01-12 | N6175027R0011 | Aviation In Service |  | Unrestricted | 4 |
+| 2026-12-18 | SPRPA127RWJ01 | SPRPA127RWJ01 Synopsis Solicitation | Albuquerque, NM | NONE | 1 |
+| 2026-12-18 | FA850127R0003 | Delivery and Installation of Integrated Base Defense Security Systems  | Warner Robins, GA | SBA | 7 |
+| 2026-12-17 | 1305M327Q066 | Janitorial Services for the North Platte, NE Weather Forecast Office | North Platte, NE | SBA | 5 |
+| 2026-12-18 | W912ES27QA016 | Noxious Weed Control |  | SBA | 4 |
+| 2027-12-10 | N00244-27-Q-0012 | Destruction Shredding Service Of Classified(Secret) Materials | San Diego, CA | SBA | 1 |
+| 2026-12-18 | 36C26327Q0151 | VA Black Hills Health Care System Solid Waste Removal Solicitation | Fort Meade, SD | Unrestricted | 3 |
+| 2027-01-07 | FA820127Q0005 | Integrated Solid Waste Management for Hill AFB | Hill Air Force Base, UT | NONE | 14 |
+| 2026-12-18 | 70LGLY27RGLB00002 | Full Food Service for FLETC, Glynco, GA. | Brunswick, GA | NONE | 36 |
+| 2026-12-22 | 124PSA27Q0045 | 124PSA27Q0045 – Combination Synopsis Solicitation for Biannual Autocla | Ames, IA | SBA | 7 |
+| 2026-12-20 | HT940627QE009 | PA System Maintenance for NMC Portsmouth and Outlying Clinics located  | Portsmouth, VA | SBA | 3 |
+| 2026-12-15 | FA462527Q1006 | Blasting Booth for Whiteman AFB | Whiteman Air Force Base, MO | NONE | 5 |

@@ -1,0 +1,40 @@
+{
+  "noticeId": "725ac3ba7f8847959c2b9ad3ded9ba28",
+  "solicitationNumber": "SP470127Q0016",
+  "title": "DLA Building 26 Eaton UPS Wallace Room",
+  "naics": "238210",
+  "type": "Combined Synopsis/Solicitation",
+  "setAside": "NONE",
+  "due": "2026-12-10T17:00:00+00:00",
+  "state": "PA",
+  "city": "Philadelphia",
+  "agency": "DEPT OF DEFENSE > DEFENSE LOGISTICS AGENCY > DCSO > DCSO PHILADELPHIA > DCSO PHILADELPHIA",
+  "contacts": [
+    {
+      "name": "Christina Nguyen",
+      "email": "Christina.Nguyen@dla.mil",
+      "phone": "4457373711"
+    }
+  ],
+  "files": [
+    {
+      "name": "RFQ_SP4701-27-Q-0016 FINAL.pdf",
+      "result": "1906 KB"
+    },
+    {
+      "name": "Attachment 1 - BOM Building 26 UPS Eaton.xlsx",
+      "result": "13 KB"
+    },
+    {
+      "name": "Attachment 2 - Question Template.xlsx",
+      "result": "9 KB"
+    },
+    {
+      "name": "Attachment 3 - JA Building 26_UPS Wallace Room_Redacted.pdf",
+      "result": "127 KB"
+    }
+  ],
+  "kind": "solicitation",
+  "description": " The Defense Logistics Agency &ndash; Troop Support has the need to provide professional services and equipment replacement for UPS models manufactured by Eaton for the Defense Logistics Agency (DLA) Troop Support located at the Naval Support Activity (NSA) Philadelphia. The contractor shall provide all personnel, transportation, equipment, tools, materials, supervision, and other items and services necessary to perform the Eaton UPS Services. The contractor shall perform the contracted services to the standards identified in the PWS in Defense Logistics Agency (DLA) Troop Support Building 26. \n",
+  "savedAt": "2026-12-03T13:32:17.836729+00:00"
+}

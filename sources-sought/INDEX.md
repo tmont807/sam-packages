@@ -563,3 +563,20 @@
 | 2026-12-12 | SSN-KSU-00057 | Pipette Calibration Services | Kayenta, AZ | Unrestricted | 1 |
 | 2026-12-11 | 36C25027Q0135 | J065--Carefusion Pyxis - New Requirement | Cleveland, OH | Unrestricted | 2 |
 | 2026-12-15 | RFI-FA8539-APX-119 | Repairs to APX-119 Identification of Friend or Foe (IFF) Systems | Aberdeen Proving Ground, MD | NONE | 1 |
+
+## 2026-12-03
+
+| Due | Notice | Title | Place | Set-aside | Files |
+|---|---|---|---|---|---|
+| 2026-12-16 | PANNWD27P0000035083 | Pre-engineered Building Construction at Tuttle Creek Lake Project, Man | Manhattan, KS | Unrestricted | 0 |
+| 2026-12-15 | IHS1532096 | Annual Inspection testing of Fire Alarm and Sprinkler System | AZ | Unrestricted | 1 |
+| 2026-12-17 | W912HY27X1CZQ | USACE Galveston District - Jadwin HVAC and Controls Redesign | TX | NONE | 1 |
+| 2026-12-16 | W50S7W27A001 | Counter-Unmanned Aircraft System (C-UAS) Netting Solutions for Aircraf | IN | Unrestricted | 1 |
+| 2026-12-14 | 36C10B27Q0154 | DA01--PACT ACT-Veteran Readiness and Employment (VR&E) Product Sustain |  | NONE | 3 |
+| 2026-12-11 | RFI_12112026ONC | REQUEST FOR INFORMATION Operational and Technical Support for the Admi |  | Unrestricted | 4 |
+| 2026-12-15 | RFI-PICSS_DEC2026 | Request for Information - Private Industry Concierge Support Services  | Aberdeen Proving Ground, MD | Unrestricted | 2 |
+| 2026-12-09 | DOIDSAM27P006 | S--STLI - Unarmed Guard Services (Dec 2026 SSSNotice) |  | Unrestricted | 16 |
+| 2026-12-09 | 36C24827Q0168 | R702--FY27 Pharmacy Wall to Wall Inventory |  | SBA | 1 |
+| 2026-12-15 | 697DCK-27-R-00070 | Iliamna Former Housing RI and LTM | AK | SBA | 0 |
+| 2026-12-22 | FDA-2027-133969 | Follow Up Request for Information for FDA Scientific Instrument Repair |  | NONE | 2 |
+| 2026-12-08 | 36C25026Q1037 | J065--Alaris Support & Maintenance | Fairlane | Unrestricted | 1 |
